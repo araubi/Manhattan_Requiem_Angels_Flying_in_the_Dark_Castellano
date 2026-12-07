@@ -34,17 +34,22 @@ Otra imagen muy extendida (SHA-1 `00422d4b82dfdac398063a0937b169275f0c656b`) tie
 
 ## Cómo aplicar el parche
 
-El parche no se aplica al disco directamente. Se aplica a una imagen de 1 MB llena de bytes FFh, con el disco copiado en la posición 4000h. El script incluido prepara esa imagen, aplica el parche y comprueba las sumas antes y después:
+Hay dos parches con el mismo resultado. El más sencillo es el BPS, que se aplica directamente al disco.
 
-1. Descarga `ManhattanRequiem_ES.ips` de la [Release v1.0](https://github.com/araubi/Manhattan_Requiem_Angels_Flying_in_the_Dark_Castellano/releases) o de la carpeta `parche/`.
-2. Ejecuta:
+### Parche BPS (recomendado)
 
-       python3 herramientas/aplica_ips.py manhattan_requiem.dsk parche/ManhattanRequiem_ES.ips ManhattanRequiem_ES.rom
+1. Descarga `ManhattanRequiem_ES.bps` de la [Release v1.0](https://github.com/araubi/Manhattan_Requiem_Angels_Flying_in_the_Dark_Castellano/releases) o de la carpeta `parche/`.
+2. Abre [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) en el navegador, o usa [Floating IPS](https://github.com/Alcaro/Flips).
+3. Elige el disco (`.dsk`) como ROM y `ManhattanRequiem_ES.bps` como parche. Aplica el parche.
+4. Cambia la extensión del resultado de `.dsk` a `.rom`. Por ejemplo, `manhattan_requiem (patched).dsk` pasa a `ManhattanRequiem_ES.rom`.
 
-Para usar otra herramienta de IPS (Floating IPS, Lunar IPS), crea antes la imagen base. Por ejemplo, en Python:
+Las dos herramientas comprueban la suma del disco y rechazan un disco distinto.
 
-    d = open("manhattan_requiem.dsk", "rb").read()
-    open("base.rom", "wb").write(b"\xff" * 0x4000 + d + b"\xff" * (0x100000 - 0x4000 - len(d)))
+### Parche IPS
+
+El formato IPS no puede mover datos, así que este parche no se aplica al disco directamente. Se aplica a una imagen de 1 MB llena de bytes FFh, con el disco copiado en la posición 4000h. El script incluido prepara esa imagen, aplica el parche y comprueba las sumas antes y después:
+
+    python3 herramientas/aplica_ips.py manhattan_requiem.dsk parche/ManhattanRequiem_ES.ips ManhattanRequiem_ES.rom
 
 El resultado es una MegaROM ASCII16 de 1 MB:
 
@@ -91,9 +96,11 @@ Todo el texto sale con una fuente latina de 8×11 puntos, en 40 columnas y 5 lí
 
 ## Contenido
 
-- `parche/ManhattanRequiem_ES.ips`: el parche, de la imagen base a la ROM traducida.
+- `parche/ManhattanRequiem_ES.bps`: el parche, del disco a la ROM traducida.
+- `parche/ManhattanRequiem_ES.ips`: el mismo parche en IPS, de la imagen base a la ROM traducida.
 - `herramientas/aplica_ips.py`: prepara la imagen base, aplica el parche y comprueba las sumas.
-- `herramientas/crea_ips.py`: crea el parche a partir del disco y de la ROM traducida.
+- `herramientas/crea_ips.py`: crea el parche IPS a partir del disco y de la ROM traducida.
+- `herramientas/crea_bps.py`: crea el parche BPS y lo comprueba.
 - `fuentes/hazlo.sh`: genera la ROM traducida a partir del disco.
 - `fuentes/es/build_es.py`: monta la MegaROM traducida.
 - `fuentes/es/trad/p*.txt`: la traducción, con el formato `POSICIÓN|texto`. La posición es la de la frase original en el disco.
@@ -109,6 +116,7 @@ Necesitas Python 3, [Pillow](https://python-pillow.org/) y [pasmo](https://pasmo
 
     sh fuentes/hazlo.sh manhattan_requiem.dsk ManhattanRequiem_ES.rom
     python3 herramientas/crea_ips.py manhattan_requiem.dsk ManhattanRequiem_ES.rom ManhattanRequiem_ES.ips
+    python3 herramientas/crea_bps.py manhattan_requiem.dsk ManhattanRequiem_ES.rom ManhattanRequiem_ES.bps
 
 El resultado es idéntico byte a byte a la ROM de la tabla anterior.
 
