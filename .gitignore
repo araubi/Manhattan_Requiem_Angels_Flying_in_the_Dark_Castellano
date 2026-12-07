@@ -1,0 +1,8 @@
+*.rom
+*.bin
+__pycache__/
+*.dsk
+*.ips.tmp
+traduccion.txt
+*_ids.tsv
+*.sym

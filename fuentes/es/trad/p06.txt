@@ -1,0 +1,240 @@
+16D44|«Y-yo no fui al piso de Sarah aquella noche. ¡Le juro que no fui!»
+16D6F|«No se me ocurre nada, pero...»
+16D7C|«Y-yo no sé nada.»
+16D86|«Sarah quería ver a su madre.»
+16D9A|«Llevaba mucho sin verla, no la conocía bien.»
+16DBB|«Sí. Sarah era adoptada. Claudia y yo no podíamos tener hijos. Creí que con una hija todo iría bien, pero no fue así.»
+16DF7|«No tengo por qué contárselo.»
+16E06|«Es la primera noticia de que Sarah tuviera un seguro de vida.»
+16E25|«¿Y qué pasa con eso?»
+16E33|«¡Eso no es asunto suyo!»
+16E42|«No se preocupe por mí: el negocio va bien.»
+16E61|«¡Ya le he dicho que va bien! ¡No tengo deudas!»
+16E83|«¿Q-quién tiene deudas?»
+16E97|«¡¡Que deba dinero o no, no es asunto suyo!!»
+16EB7|«Fue tan repentino que aún no me lo creo.»
+16ECE|«¿De qué conoce a Sarah? Ah, antes de venir aquí estuvo en Liberty Town. ¿Salía usted con ella?»
+16F14|«Estoy ocupado. Váyase.»
+16F24|«Sarah era guapa, como yo.»
+16F35|«¿Y qué pasa con esto?»
+16F43|«¿Qué es eso?»
+16F51|«E-eso es...»
+16F5A|«¿Qué es eso?»
+16F65|«Bah, un reloj barato.»
+16F73|«No lo he visto nunca.»
+16F7C|«N-no es mío.»
+16F8A|«No lo sé.»
+16F92|El crítico observaba fijamente a J.B.
+16FAC|«Usted es J.B. Harold. Arnold me ha avisado. Dice que es usted policía de Liberty Town.»
+16FDD|«¿Usted? ¿Qué quiere?»
+16FEB|«¿De qué se trata?»
+16FF6|«Marlowe Dixons.»
+17003|«70 años.»
+1700A|«¿Ha venido aquí sin averiguar antes quién soy?»
+17025|«Eso no hace falta para hablar.»
+17037|«Mujer y tres hijos. Los chicos hace tiempo que se independizaron.»
+17058|«De Boston.»
+1705F|«Llevo 40 años haciendo crítica teatral.»
+17076|«¿Sarah Shields? ¿Investiga a esa mujer? ¿Y qué quiere preguntarme?»
+170A3|«¿Sabe qué relación había entre Sarah J. Shields y Lawrence Bloom?»
+170C4|«Esta es la carta que dejó Lawrence. ¿Entiende lo que quería decir?» Y Dixons le entregó a J.B. una carta en un sobre.
+1710E|«Es periodista de la N.Y. Magazine. Me pidió una crítica de la nueva obra de Andy Moore.»
+1713B|«No lo sé.»
+1714C|«Un joven que aún no sabe lo que es sufrir.»
+17161|«Es el abogado de los Bloom, pero quién sabe qué trama. Lawrence nunca se fió de verdad de él.»
+1719B|«No lo sé.»
+171A8|«Reconozco su talento como director.»
+171C0|«La secretaria de Andy Moore.»
+171D1|«Quiero ver hasta dónde llega en esta obra.»
+171ED|«No lo sé.»
+171F6|«Lawrence era un gran empresario. Es triste que un amigo se vaya antes que uno.»
+17227|«No lo sé.»
+1722F|«Es un buen hombre, muy serio.»
+17241|«Parece caprichosa, pero tiene buen corazón.»
+17270|«Yo quiero lo mismo que usted: la verdad. La verdad sobre el suicidio de Sarah, causado por el testamento de Lawrence...»
+172AF|«¿El día que murió Sarah? ¿Así que a Sarah Shields la mataron?»
+172D2|«Tengo curiosidad por ver qué obra nos ofrece Andy Moore.»
+172F8|«¿Sabe algo de aquel caso? Aquello fue cosa de Lawrence... No, nada...»
+17324|«Lawrence montó el secuestro para vender la caja de música. Sacrificó a su familia por el éxito. Fue un crimen pensado para ganarse la compasión de la gente...»
+1738F|«Lawrence nombró heredera a una chica llamada Sarah, pero dicen que se suicidó.»
+173B5|«Creo que entiendo por qué Lawrence dejó dicho aquello.»
+173E1|«El testamento de Lawrence lo guardo yo.»
+173F9|«¿Es usted un hombre de fiar...?»
+17416|«¿Por qué investiga a esa chica, Sarah? Vaya... ¿porque quiere saber la verdad? ¿Y ha descubierto algo?»
+17453|«¿Esta es Sarah Shields?»
+1745E|«No lo sé.»
+17467|«Una caja de música Laurie.»
+17471|«No tiene nada que ver conmigo.»
+1748C|«Sí, Laurie estaba viva. Lawrence escondió a su hija en Chicago. Pero ella rechazó la codicia de su padre y se fue de casa. ¿Así que Sarah era hija de Laurie?»
+174F7|«¿Y qué pasa con eso?»
+17502|«Lawrence lo consiguió todo en la vida. Su único error fue el remordimiento que le quedó dentro. Al final de su vida, lo dejó todo en esta carta.»
+1756B|Sentada en el sofá, ella miraba a J.B. con mucho interés.
+17590|«Hola. ¿Es usted detective? ¿Policía de Liberty Town? ¿Y qué quiere de mí un policía?»
+175CC|«¿Qué desea?»
+175D9|«Parece interesante. Le escucho.»
+175EE|«Nancy Kellerman. ¿Y usted? J.B. Harold. Encantada.»
+17612|«Casi 30.»
+1761B|«Digamos que soy una señora aburrida y ociosa.»
+17634|«Grupo B.»
+1763A|«Estoy casada, pero me voy a separar. Vivo en esta casa con mi hermano Leonard.»
+17667|«Nací en esta casa.»
+17677|«Acabé la universidad, hice lo que quise y me casé con quien eligió mi abuelo. Pero no salió bien y pronto me divorciaré.»
+176B8|«¿Sarah Shields? ¿Qué pasa con ella?»
+176CB|«Yo no sé nada...»
+176D9|«Sí, tiene razón: era la heredera de mi abuelo. Señor Harold, estoy preocupada. ¿Y si Leonard tiene algo que ver con su suicidio...?»
+17726|«No lo sé.»
+1772D|«Es el marido de una amiga de la universidad.»
+1774A|«No lo sé.»
+17755|«Leonard lleva una empresa en Wall Street, "Bloom & Co.". Una financiera montada gracias al nombre de mi abuelo.»
+17793|«Su oficina está en el West Side, en la calle 98. Allí lo encontrará.»
+177B9|«No lo sé.»
+177D0|«¿Conoce a Selina? Es amiga mía de la universidad. Cuando quiso abrir su tienda en Greenwich, le presenté a mi hermano para el dinero.»
+1782B|«Mi abuelo ha fallecido.»
+1783D|«No lo sé.»
+17844|«Trabaja muy bien.»
+17855|«Antes era el chófer de mi abuelo.»
+1786F|«No lo sé.»
+17876|«El mejor amigo de mi abuelo. Tiene fama de crítico duro, pero nos quiere mucho a mi hermano y a mí, que perdimos pronto a nuestros padres.»
+178D3|«Espere, que me acuerde... Sí, ese día Leonard tardaba en volver. Le esperé despierta hasta muy tarde, pero me entró sueño y me dormí.»
+17922|«No quiero líos. De eso pregunte al abogado, Roy Baker.»
+17954|«No me interesa a quién vaya la fortuna de mi abuelo.»
+17978|«He aprendido que, por mucho dinero que tengas, el amor de verdad no se compra.»
+179A1|«Sí, lo he oído. La verdadera hija de mi abuelo fue secuestrada. Por eso, sin hijos, adoptó a nuestro padre, el de Leonard y mío.»
+179FE|«Me estaba aburriendo. Cuando quiera charlar, aquí me tiene.»
+17A20|«No le conozco.»
+17A2D|«Mi hermano va mucho a ese local.»
+17A40|«Pues no lo sé.»
+17A4B|«Es un juguete de Bloom Toys. Dicen que la empresa creció gracias a esta caja de música. Pero mi abuelo apenas hablaba de ella. Si salía el tema, se enfadaba.»
+17AA5|«No lo sé.»
+17ABE|«Leonard fuma Camel.»
+17ACF|«Sarah, hija de Laurie Bloom... Así que era eso.»
+17AEA|«No lo sé.»
+17AEF|«A mí ya me da igual.»
+17B02|El hombre de gafas tenía cara de nervioso.
+17B1F|Le temblaban un poco los labios.
+17B33|«¿Qué quiere de mí?»
+17B44|«Si es de trabajo, le escucho.»
+17B54|«No tengo ganas de hablar con usted.»
+17B61|«¡No tengo nada que contarle! ¡Váyase!»
+17B75|«Roy Baker.»
+17B7F|«Mayor que usted.»
+17B8B|«Abogado.»
+17B92|«Grupo AB.»
+17B99|«Tengo un hermano, pero no nos tratamos.»
+17BA8|«Soy de Richmond.»
+17BB5|«Abrí este despacho hace 10 años.»
+17BCC|«¿Sarah Shields? ¿Y usted quién es?»
+17BDF|«¿Qué relación tiene con esa Sarah Shields? ¿Se conocían de Liberty Town? Vaya, así que viene de ese pueblucho.»
+17C1F|«Qué pesado. No tengo nada que contarle.»
+17C38|«Ah, ese periodista repelente.»
+17C4C|«No conozco a ese hombre.»
+17C5A|«No lo sé...»
+17C65|«No lo sé.»
+17C6D|«Leonard se dedica a la usura, qué desastre. Así no lo aceptarán como heredero de los Bloom.»
+17CA5|«Soy abogado.»
+17CB2|«No lo sé.»
+17CBB|«¿Ha hecho algo ese hombre...?»
+17CCD|«No trato con hombres así.»
+17CDE|«No lo sé.»
+17CEC|«El presidente fue un gran empresario.»
+17D00|«No lo sé.»
+17D06|«El señor Dixons era amigo del presidente Bloom. Pero eso no le da derecho a meterse en la herencia.»
+17D3E|«Nancy es una niña caprichosa y muy curiosa.»
+17D57|«El chófer de los Bloom.»
+17D68|«Un hombre afortunado: el presidente le regaló un restaurante al jubilarse.»
+17D90|«Dicen que un policía anda husmeando, pero los Bloom no tienen nada que ver con ningún crimen.»
+17DC3|«Trabajando, por supuesto.»
+17DD2|«¿Qué insinúa?»
+17DE2|«¿Qué tiene usted que ver con la herencia de los Bloom?»
+17DFA|«Soy abogado. No tengo deudas.»
+17E0F|«Eso no es asunto suyo.»
+17E1F|«¿Y-y qué pasa con eso...? No me gusta el juego.»
+17E38|«A quién nombrara heredero el presidente no es asunto suyo. Además, el testamento no está aquí. Lo guarda un amigo del presidente.»
+17E89|«No se meta en líos raros y vuélvase a su pueblo.»
+17EAD|«¿Y qué pasa con esa chica...?»
+17EC0|«¿Por qué tiene usted eso...?»
+17ED5|«No lo sé.»
+17EF0|«No lo sé.»
+17EF9|El joven miraba fijamente a J.B.
+17F11|«Si es vendedor, no me interesa.»
+17F23|«Ah, es usted.»
+17F2F|«¿De qué se trata?»
+17F3B|«Harry Rollins. ¿Y usted? ¿J.B. Harold? No me suena.»
+17F66|«22.»
+17F6A|«Soy el chófer de esta casa.»
+17F78|«Grupo B.»
+17F7E|«Mis padres viven en el pueblo.»
+17F93|«Nací en Atlanta.»
+17FA0|«Llevo un año trabajando en esta casa.»
+17FBA|«¿Sarah Shields? ¿Y usted qué es de esa mujer?»
+17FD1|«Murió una mujer con ese nombre y en esta casa están todos revolucionados.»
+17FF4|«No lo sé.»
+18006|«Mucha fachada y nada dentro.»
+18020|«El abogado Baker parece serio, pero quién sabe qué hace a escondidas. También en lo de la herencia.»
+1805E|«No lo sé.»
+18078|«Era un hombre digno y admirable. Nada que ver con Leonard.»
+1809E|«No lo sé.»
+180A4|«La señora Nancy es buena gente. Me cae bien.»
+180BD|«Ah, el señor Shields era el chófer anterior.»
+180D4|«Ese policía también vino aquí. ¿Ha pasado algo?»
+18102|«No me acuerdo bien, pero estaría en mi cuarto.»
+18122|«No va conmigo, pero hace días que todos andan alborotados con no sé qué del testamento.»
+18150|«No sé nada de eso.»
+1815B|«Parece que el presidente nombró heredera a alguien inesperado. Y encima esa persona ha muerto, así que se ha armado otro lío.»
+181AD|«¿Qué está investigando? En esta casa, si rascas, sale mucha porquería.»
+181DB|«Ahora todo gira en torno a la herencia del presidente. Parece que el asunto se ha complicado mucho.»
+18210|«No le conozco.»
+1821C|«No lo sé.»
+1823B|Era un joven de aspecto frívolo.
+18253|«Bienvenido. ¿Quiere saber de Sarah? ¿Y usted quién es? Vaya, J.B. Harold, de Liberty Town.»
+1828E|«Vaya, es usted.»
+1829A|«¿Quiere hablar?»
+182A6|«¿De qué se trata?»
+182B0|«Johnny Gere.»
+182BA|«Más joven que usted.»
+182C7|«¿No lo ve? Soy dependiente de la tienda.»
+182DC|«Grupo A, creo.»
+182E6|«Vivo solo.»
+182F1|«De Memphis.»
+182F9|«Llevo 3 años aquí. Esto tiene mala pinta; estoy pensando en dejarlo.»
+1832F|«¿Conocía a Sarah? Pobre, murió.»
+1834D|«Era guapa, pero bastante estrecha.»
+18361|«Ahora que lo dice, el día que murió Sarah el jefe estaba nervioso desde por la mañana. Muy irritado.»
+1838E|«No lo sé.»
+18397|«El jefe es el padre de Sarah. Y le aviso: es un tacaño.»
+183B9|«La madame de un local llamado M&M. Sarah trabajaba allí.»
+183DC|«No lo sé.»
+183ED|«Mi novia. Está loca por mí, pero es un rollo. Me agobia mucho.»
+1841B|«No lo sé.»
+18424|«Los hombres no me interesan.»
+18434|«No lo sé.»
+1843B|«Es actriz. Tiene carácter, pero está muy bien.»
+1845C|«Su nueva tienda también la paga el jefe. No sé qué le ve a ese viejo, pero se casarán. El jefe no tiene un duro y presume; seguro que debe dinero.»
+184BC|«No lo sé.»
+184C2|«La primera mujer del jefe. La madre de Sarah, la que murió.»
+184E4|«Esa vieja se pasa el día vigilando quién entra y sale del edificio. Hay que tener ganas.»
+18515|«Una amiga de Sarah.»
+18534|«¿La noche del 9? En una fiesta aburrida con Franny. A las 10 nos separamos. ¿Y luego? No sea pesado. Estuve hasta el amanecer con una monada que conocí allí.»
+185A0|«Yo no lo entiendo.»
+185B2|«Sarah tenía una carta de su madre. Me la enseñó.»
+185DC|«Sí, el jefe tendrá deudas. Para estar en la Quinta Avenida, esta tienda vende muy poco.»
+18612|«Sí, Sarah tenía una amiga muy pesada con los seguros. Yo me escapé, pero Sarah creo que se hizo uno.»
+18659|«¿De qué habla?»
+18665|«Creo que trabajaba bastante bien.»
+1867B|«Sí, habíamos quedado para cenar el 11. Si pensaba matarse, ¿para qué quedaba?»
+186B8|«Antes de que se suicidara, había quedado con ella para salir.»
+186DD|«Es Sarah.»
+186E2|«El local donde trabajaba Sarah.»
+186F1|«Sí, es la carta que me enseñó.»
+18706|«No lo sé.»
+1870F|«Una vez Sarah me contó que un cliente le propuso presentarse a una audición de Broadway.»
+18746|«No lo sé.»
+18755|«Sí, el jefe siempre fuma Camel.»
+1876C|«Vaya, así que Sarah no era hija del jefe. Ya veo.»
+1878A|«Pues no lo sé.»
+18798|«Eso no tiene nada que ver conmigo.»
+187A5|El joven tenía la mirada perdida.
+187BB|«¿Qué quiere? ¿Ver a Sarah? Eso es imposible.»
+187DE|«Ah, es usted.»
+187EA|«Si es algo que sé, se lo cuento.»
+187FF|«¿De qué se trata?»

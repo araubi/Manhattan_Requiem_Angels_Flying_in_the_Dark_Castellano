@@ -1,0 +1,222 @@
+# menús
+04A6C|Salir a investigar
+04A74|Hablar del caso
+04A7F|Hablar de implicados
+04A89|Hablar de la pista
+04A92|Enseñar un objeto
+04A9B|Enseñar un objeto
+04AA4|Elegir sospechoso
+04AAC|Ir a otro sitio
+04AB1|Entrar
+04AB6|Ir a la oficina
+04AC1|Ir a la biblioteca
+04ACA|Ir al bar Bless
+04AD4|Preguntar por pista
+04ADD|Mirar los periódicos
+04AE8|Salir
+04AEE|Descansar
+04AF4|Seguir investigando
+04AFA|Preguntar por ahí
+04B02|Preguntar en otro
+04B0D|Ir a otro barrio
+04B17|Observar
+04B22|Saludar
+04B2A|Preguntar por él
+04B34|Hablar de implicados
+04B3E|Registrar el cuarto
+04B47|Llamar a otro
+04B51|Buscar pistas
+04B59|Preguntar por Sarah
+04B62|Coger algo
+04B69|Llamar a alguien
+04B70|Acorralar
+04B77|Escuchar
+04B7C|Pedir la verdad
+04B87|Enseñar un objeto
+04B90|Preguntar por pista
+# personas
+04B99|Sarah J. Shields
+04BA3|Jud Gregory
+04BAD|Jane Gregory
+04BB8|Pete Guilford
+04BC3|Richard Christie
+04BCF|Lauren Bennett
+04BD9|Roberta Banzetti
+04BE5|Matt Smith
+04BED|Marlowe Dixons
+04BF8|Nancy Kellerman
+04C03|Leonard Bloom
+04C0D|Roy Baker
+04C15|Harry Rollins
+04C1E|Franny Vincent
+04C29|Johnny Gere
+04C31|Suzanne Higgins
+04C3B|Dick Baker
+04C45|Ann Murphy
+04C4E|Grace Jackson
+04C58|Eric Hall
+04C61|Bernard Armstrong
+04C70|Patricia Thompson
+04C7C|William Shields
+04C87|Andy Moore
+04C90|Diane Mueller
+04C9B|Barbara Lane
+04CA4|Aaron Lambert
+04CAF|Allen Houston
+04CBA|Norman Sleazy
+04CC5|Linda Wilson
+04CCF|Roger Gibson
+04CD9|Selina Brown
+04CE3|Margaret Morris
+04CEE|Arnold Young
+04CF8|Lawrence Bloom
+04D03|Sarah N. Shields
+04D0D|Sarah O. Shields
+04D17|Claudia Shields
+04D23|Catherine White
+04D2E|Mark Bennett
+# lugares
+04D37|Wall Street
+04D3E|Chinatown
+04D46|SoHo
+04D4B|Greenwich Village
+04D55|East Village
+04D5E|Broadway
+04D66|Quinta Avenida
+04D6B|East Side
+04D73|West Side
+04D7B|Harlem
+04D80|Oficina de Jud
+04D88|Biblioteca de NY
+04D94|Bar Bless
+04D9C|New York Magazine
+04DA9|Club M&M
+04DB1|Casa de los Bloom
+04DB8|Pisos Higgins
+04DC1|Préstamos Christie
+04DCC|Bloom y Cía.
+04DD4|Bufete de Baker
+04DE0|Piso de Dick Baker
+04DEE|Boutique Avenue
+04DFA|Big Apple
+04E03|Piso de Sarah O.
+04E12|Macy's
+04E18|Wonder Up
+04E20|The Lawrence House
+04E2C|Pineapple Dance
+04E3A|Oficina de Houston
+04E46|Galería Gibson
+04E51|Restaurante Seiki
+04E57|Banco de NY
+04E61|Teatro de Broadway
+04E6C|Oficina de Dixons
+04E78|Casa de Sleazy
+04E86|Casa de L. Bennett
+04E92|Hotel Edison
+04E9C|Discos Bleecker
+04EA8|Teatro Lala
+# rincones
+04EB0|Junto a la cama
+04EB7|Mesa
+04EBA|Suelo
+04EBD|Ventana
+04EC2|Otros
+04EC7|Junto a la cama
+04ECE|Mesa
+04ED1|Suelo
+04ED4|Ventana
+04ED9|Otros
+# objetos
+04EDE|Foto de Sarah
+04EE5|Tarjeta del M&M
+04EF0|Carta de su madre
+04EFA|Caja de música
+04F00|Partitura
+04F04|Tarjeta audición
+04F0F|Pastillas blancas
+04F16|Cuchara
+04F1B|Perfume
+04F1F|Reloj
+04F23|Llave
+04F26|Tabaco
+04F2A|Partida de nacim.
+04F31|Guion
+04F35|Testamento
+04F3A|Esquela Lawrence
+04F48|Anuncio: se busca
+04F50|Noticia Sarah O.
+04F5E|Noticia Sarah N.
+# temas
+04F6C|Causa de la muerte
+04F74|Hora de la muerte
+04F7C|Lugar del hallazgo
+04F87|Quién la encontró
+04F8E|Cómo la hallaron
+04F98|Sobre el asesino
+04FA0|Aviso de Catherine
+04FAC|Los hechos
+04FB3|Relación Sarah J.
+04FBF|Sobre el asesino
+04FC7|Caso Sarah J.
+04FD4|Caso Sarah O.
+04FE1|Caso Sarah N.
+04FEE|Caso Mark Bennett
+04FFA|Secuestro Bloom
+05006|Nombre
+0500A|Edad
+0500E|Oficio
+05012|Grupo sanguíneo
+05017|Familia
+0501B|Lugar de origen
+05020|La noche del 9
+0502A|Sobre el préstamo
+05032|Por qué se suicidó
+0503D|Su madre
+05048|Sarah trabajando
+05051|La cita con Sarah
+05059|La vida de Sarah
+05063|El seguro de vida
+0506D|La caja de música
+05077|Secuestro Bloom
+05083|Marcas ventana
+0508D|Cortina quemada
+05099|Lo que vio
+050A1|Sobre «Angel»
+050AD|Sobre la audición
+050B9|Qué hizo el día 24
+050C1|Qué hizo el día 22
+050C9|Sus deudas
+050D1|El testamento
+050DA|La herencia
+050E4|Su boda
+050EC|Cómo va la tienda
+050F6|Cómo va la empresa
+050FE|Guerra de Vietnam
+05109|
+0510E|Su divorcio
+05116|Por qué llamó
+05120|La denuncia
+0512B|Muerte del marido
+05135|Muerte de su hija
+0513F|Muerte de la mujer
+05149|Muerte de su novia
+05154|Muerte del hermano
+0515E|Timbas de póker
+0516A|Origen de Sarah
+05175|Cómo conoció a S.
+0517E|
+05183|¿Algo más?
+0518E|¿Quién la mató?
+05199|¿Por qué la mató?
+051A3|
+051A6|¿Cómo lo hizo?
+051AC|¿Quién lo encargó?
+051B6|¿Qué sabe usted?
+051C1|Trayectoria
+051C7|Repasar el caso
+051D0|Repasar relaciones
+051DA|Guardar la partida
+051E5|      DISK
+051ED|      S-RAM
+051F6|      FILE 1
+05200|      FILE 2

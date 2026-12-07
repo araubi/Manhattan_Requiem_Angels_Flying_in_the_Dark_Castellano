@@ -1,0 +1,229 @@
+0E400|J.B. salió a investigar el misterio de la muerte de Sarah Shields.
+0E41C|Lauren Bennett estaba allí.
+0E42E|J.B. estaba ante la oficina de Jud.
+0E444|J.B. fue a la biblioteca municipal, donde trabaja Jane, la hija de Jud.
+0E462|A J.B. no se le ocurría ningún otro sitio donde preguntar.
+0E480|Al oír la llamada, salió otra persona.
+0E492|J.B. salió de la biblioteca municipal.
+0E49E|J.B. le pidió a Jane que buscara artículos de prensa que pudieran servir de pista.
+0E4C1|No había nada que a J.B. le apeteciera coger y mirar.
+0E4DD|J.B. llamó a la persona de la habitación de al lado.
+0E4F2|«J.B., si no me dices qué artículo buscar, no sé por dónde empezar.»
+0E512|J.B. llegó al distrito financiero del Bajo Manhattan.
+0E52C|J.B. se quedó un rato mirando los edificios. Pero no creía que allí hubiera pistas para resolver la muerte de Sarah.
+0E55E|J.B. bajó por Canal Street hacia el sur y llegó a Chinatown.
+0E57D|Flotaba en el aire el aroma exótico del pato a la pekinesa. J.B. no creía que allí hubiera pistas del caso de Sarah Shields.
+0E5BA|J.B. llegó a las callejuelas del SoHo, la meca del arte de los lofts.
+0E5DA|J.B. caminó hasta la calle principal, pero no le apetecía entrar en las galerías y tiendas llenas de jóvenes neoyorquinos.
+0E61A|J.B. miró de reojo a los artistas callejeros de Washington Square y llegó al Village, lleno de boutiques originales.
+0E658|Greenwich Village mostraba la Nueva York libre, alegre e informal. J.B. siguió paseando un rato por sus calles.
+0E698|J.B. estaba ante el edificio de las oficinas de Bloom & Co.
+0E6B6|J.B. fue a ver a Leonard Bloom.
+0E6CC|Nada más ver a J.B., Leonard Bloom puso cara de fastidio.
+0E6EF|J.B. salió de las oficinas de Bloom & Co.
+0E704|J.B. llegó al Banco de Nueva York.
+0E716|En recepción, J.B. preguntó por Linda Wilson.
+0E735|J.B. salió del banco.
+0E741|J.B. se metió por las callejuelas de Chinatown y, casi perdiéndose, llegó por fin al restaurante que buscaba.
+0E778|«Bienvenido.» Salió una camarera con cara de cansada.
+0E799|«¿Otra vez usted...?», dijo la camarera con desgana.
+0E7BF|J.B. salió del local con la sensación de tener grasa hasta en los huesos.
+0E7E6|J.B. llegó al edificio de apartamentos donde había vivido Sarah Shields.
+0E7FD|«¿Quién es usted? ¿A qué piso va?» El portero del edificio detuvo a J.B.
+0E828|«Vaya, es usted.»
+0E836|J.B. se quedó un rato ante el edificio, mirando la ventana del piso desde donde se tiró Sarah.
+0E864|J.B. llegó al edificio donde vivía la persona que encontró el cadáver de Sarah.
+0E883|«Ese hombre sabe algo», pensaba J.B.
+0E89F|Tras unos golpes fuertes, el inquilino entreabrió por fin la puerta y asomó la cara.
+0E8CD|Al oír llamar a J.B., Dick Baker se asomó.
+0E8ED|J.B. salió del edificio.
+0E8FA|La oficina de Roger Gibson estaba en un edificio viejo.
+0E91B|«Pase.» Salió un hombre con barba.
+0E932|Al entrar en la tienda, apareció Roger Gibson.
+0E94F|J.B. salió del edificio.
+0E95A|J.B. llegó a la tienda de regalos y objetos antiguos que lleva Selina Brown.
+0E989|«Bienvenido.» Apareció una mujer con una sonrisa amable.
+0E9AC|«¿Qué desea?» Apareció Selina Brown.
+0E9C9|Al ver a J.B., ella puso mala cara.
+0E9E3|J.B. salió de la tienda.
+0E9EE|J.B. estaba ante una tienda en un rincón de Greenwich Village.
+0EA0F|La tienda estaba en penumbra. Apareció una mujer joven.
+0EA27|«Vaya, pase.»
+0EA36|J.B. salió de la tienda.
+0EA43|J.B. llegó al cine del off-Broadway donde trabaja la compañera de piso de Sarah.
+0EA6A|«Franny sabe algo», pensó J.B., y vino a verla.
+0EA8E|Franny Vincent estaba en la taquilla.
+0EAA7|J.B. vio a Franny y se acercó a ella.
+0EAB9|«¿Qué quiere?», dijo Franny de mal humor.
+0EAD7|Franny estaba de pie, con la mirada perdida.
+0EAEC|J.B. salió del oscuro cine.
+0EAFF|El joven empresario miraba a J.B. con desconfianza.
+0EB1C|La visita de J.B. pareció sorprenderle un poco.
+0EB3A|Él evitaba mirar a J.B. a los ojos.
+0EB54|«¿Así que usted es J.B. Harold? Nancy me ha llamado hace un rato. ¿Qué ha venido a husmear?»
+0EB84|«¿Usted otra vez? ¿Qué quiere ahora?»
+0EB97|«Qué hombre tan pesado. ¿De qué se trata?»
+0EBA7|«Ya no tenemos nada de qué hablar.»
+0EBB3|«¿Qué quiere saber?»
+0EBBF|«Lo siento, pero no tengo tiempo para charlar con usted.»
+0EBDE|«No tengo nada más que decirle. Salvo que venga a hacer negocios, claro.»
+0EBFB|«Leonard Bloom.»
+0EC07|«28.»
+0EC0C|«Soy el presidente de Bloom & Co.»
+0EC1C|«Grupo B.»
+0EC22|«Por suerte sigo soltero. Mis padres murieron hace 10 años en un accidente de avión, de viaje por Europa.»
+0EC56|«Me crié en Manhattan.»
+0EC62|«¿Por qué iba a contarle eso a alguien como usted, que no sé ni quién es?»
+0EC83|«¿Sarah Shields? Vaya, así que anda investigando a esa mujer. ¿Quién le envía?»
+0ECB4|«¿Se puede saber qué quiere preguntarme?»
+0ECC8|«¡No tengo nada que decir sobre esa mujer!»
+0ECDF|«Vaya, así que es amigo de ese hombre.»
+0ECF5|«No conozco a ese hombre...»
+0ED04|«Aunque hubiera alguien así entre nuestros clientes, eso no es asunto suyo.»
+0ED33|«Ah, la madame del M&M. Le encanta contar que enviudó joven y que lo pasó muy mal. Quién sabe cuánto hay de verdad en eso.»
+0ED8B|«Ese camarero es muy callado para ser italiano. Aunque no lo parezca, está loco por la madame.»
+0EDC1|«¿Qué clase de persona le parezco?»
+0EDD8|«Bah, un hombre aburrido.»
+0EDE6|«No conozco a esa mujer.»
+0EDF1|«No lo sé.»
+0EDFA|«Sí, lo vi en el M&M. Parece que ser productor atrae a las mujeres. Un cuarentón desagradable.»
+0EE32|«Pues no recuerdo a esa mujer.»
+0EE44|«Es actriz. Una mujer de carácter. La invité a cenar y me dijo que no sin pensárselo.»
+0EE6D|«No lo sé.»
+0EE76|«Mi abuelo levantó él solo el imperio Bloom. Un empresario extraordinario.»
+0EE94|«Hay quien dice que mi abuelo no me tenía en cuenta, pero soy el heredero legítimo del imperio Bloom.»
+0EECC|«No lo sé.»
+0EED4|«Es mi hermana, la que ha vuelto a casa. Se casó con el único hijo del grupo Kellerman, socio de mi abuelo, pero no salió bien y volvió a finales del mes pasado.»
+0EF1E|«Es nuestro chófer. ¿Le ha contado algo?»
+0EF36|«Ah, ese policía que huele a alcohol. No sé qué estará husmeando, pero es una molestia.»
+0EF64|«Shields era el chófer de mi abuelo.»
+0EF7B|«Un viejo amigo de mi abuelo.»
+0EF9A|«¿Qué hacía la noche del 9? En casa, por supuesto. Por salud, me acuesto siempre a las 11.»
+0EFD8|«Qué pesado. Lo que yo haga y cuándo es asunto mío.»
+0EFF3|«La herencia debe ir a quien le corresponde. ¿No le parece?»
+0F01C|«Eso no es asunto suyo.»
+0F02D|«No pienso meterme en algo tan engorroso.»
+0F043|«Gracias a eso, nos va bien. En esta ciudad hay mucha gente que quiere dinero prestado.»
+0F081|«No tengo nada que contarle. Váyase de una vez.»
+0F09D|«N-no conozco a esa mujer...»
+0F0AE|«¿Qué pasa con esa tienda?»
+0F0BC|«¿Y qué quiere que le diga si me enseña eso?»
+0F0D5|«No sé qué es eso.»
+0F0E4|«Qué hombre tan pesado. ¡Váyase!»
+0F0F6|«¿Y qué?»
+0F101|«No es mío.»
+0F10E|«No lo sé.»
+0F117|«Váyase de una vez.»
+0F125|Ella tenía la mirada vacía.
+0F135|La visita de J.B. parecía molestar a Franny.
+0F153|Ella tenía la mirada vacía.
+0F162|«¿J.B. Harold, policía de Liberty Town? Así que conocía a Sarah...»
+0F18E|«¿Otra vez usted?»
+0F198|«No tengo nada que contarle.»
+0F1A9|«¿Qué pasa?»
+0F1AF|«¿De qué quiere hablarme?»
+0F1B9|«Sarah ya está muerta. Deje en paz a los muertos.»
+0F1DD|«Váyase. Ya no tengo nada que contarle.»
+0F1F3|«Franny Vincent.»
+0F200|«23.»
+0F204|«Ya lo ve, vendo entradas en el cine.»
+0F21A|«Grupo B.»
+0F21F|«Tengo a mis padres y un hermano pequeño.»
+0F22E|«De Brooklyn.»
+0F237|«Al acabar el instituto vine a esta ciudad persiguiendo un sueño. Creía que al otro lado del puente habría algo. Pero esto es lo que hay.»
+0F27C|«No quiero hablar más de Sarah. Para mí también fue algo terrible. Encima tengo que buscar otra compañera de piso. Pagar el alquiler sola es muy duro.»
+0F2DB|«Parecía tranquila, pero hacía daño a la gente sin inmutarse. Era muy fría y siempre parecía leerte el pensamiento.»
+0F32A|«A lo mejor a Sarah la mataron... No, nada, olvídelo.»
+0F346|«No conozco a esa persona.»
+0F353|«Es el padre de Sarah. Vino al piso dos o tres veces. Aunque a Sarah no parecía caerle muy bien.»
+0F39B|«La madame del local donde Sarah tocaba el piano. Siempre decía que era muy amable y buena persona.»
+0F3CB|«No lo sé.»
+0F3D2|«¿Quién es ese?»
+0F3DE|«No lo sé.»
+0F3E5|«Soy una persona normal.»
+0F3F5|«No se lo dije a la policía, pero ese hombre siempre parecía espiar nuestro piso. Me da escalofríos.»
+0F42A|«Cualquier chica que sueñe con Broadway lo conoce. Es un productor muy famoso.»
+0F459|«Pues no lo sé.»
+0F463|«Es actriz. ¿No la conoce?»
+0F474|«No lo sé...»
+0F47D|«No lo sé.»
+0F483|«La madre que buscaba Sarah.»
+0F495|«Mi novio. Trabaja en la casa de préstamos Christie.»
+0F4B4|«A esa señora le encanta meter las narices en la vida de los demás.»
+0F4D7|«Una amiga. Fue Ann quien me presentó a Sarah. Trabaja en Macy's, unos grandes almacenes cerca de Broadway.»
+0F52D|«Ese día estuve bebiendo hasta el amanecer en una fiesta de amigos. Luego estuve con mi novio. ¿Su nombre? Johnny Gere.»
+0F577|«Y-yo no volví al piso...»
+0F58C|«Yo qué sé. Tendría sus motivos, que nadie más entiende.»
+0F5B7|«Sabía que Sarah vino a Manhattan a buscar a su madre. Pero creo que no llegó a encontrarla.»
+0F5EC|«Vivíamos juntas, pero apenas nos veíamos. Cuando yo volvía del trabajo, Sarah estaba en el local, y cuando ella volvía, yo ya estaba en la cama.»
+0F645|«Si Sarah tenía seguro o no, no es asunto mío.»
+0F667|«Comenté que buscaba compañera de piso y mi amiga Ann Murphy me la presentó. Fue hace unos 3 meses.»
+0F6B1|«Eso no tiene nada que ver conmigo.»
+0F6BF|«Pienso casarme con Johnny.»
+0F6DA|«Nada. Sarah está muerta. No quiero hablar más de ella.»
+0F6FD|«¿Por qué tiene usted una foto de Sarah?»
+0F713|«Es donde trabajaba Sarah.»
+0F71E|«No lo sé.»
+0F723|«Es igual que la caja de música que tenía Sarah cuando murió.»
+0F742|«No lo sé.»
+0F749|«Sarah siempre tomaba esa medicina.»
+0F75E|«No lo sé.»
+0F765|«No es mío.»
+0F771|«No es la llave del piso.»
+0F77D|«Yo no fumo. Sarah tampoco fumaba.»
+0F794|«¿Qué pasa con eso?»
+0F7A3|La mujer de mediana edad miraba a J.B. con mucha curiosidad.
+0F7C2|Suzanne Higgins miraba fijamente a J.B.
+0F7DD|«¿Sarah Shields? Así que la conocía. No le había visto nunca por aquí.»
+0F7FC|«Vaya, es usted.»
+0F808|«¿Qué quiere saber?»
+0F817|«Suzanne Higgins. ¿Es usted detective?»
+0F830|«¡Qué grosero, preguntarle la edad a una mujer!»
+0F847|«Soy la portera de este edificio.»
+0F859|«Grupo A. Si pregunta esas cosas, seguro que es detective. Ya me lo parecía. ¿Es que a esa chica, Sarah, la mataron?»
+0F8A2|«Mi marido murió de una enfermedad hace 5 años, mis hijos se fueron de casa y ahora vivo sola.»
+0F8CF|«Soy de Nueva Jersey.»
+0F8E2|«Es una historia muy larga.»
+0F8ED|«Es usted el tercer hombre que viene a preguntar lo mismo.»
+0F90A|«Parecía una mosquita muerta, pero esas son las peores. Entraban y salían hombres de su piso sin parar.»
+0F941|«Si tanto quiere saber de ella, le enseñaré el piso. Pero que no se entere Franny.» Y Suzanne Higgins abrió la puerta con la llave maestra.
+0F9A4|«No lo sé.»
+0F9AC|«Dice que es prestamista, pero tiene una cara muy desagradable. Su hija murió y ni vino a dar el pésame, ni a por sus cosas. Pobre chica.»
+0FA08|«No lo sé.»
+0FA0F|«¿Quién es ese?»
+0FA24|«Ha salido a trabajar. Me dijeron que trabaja en un cine llamado "Theater Lala", detrás de la calle Bowery.»
+0FA63|«Esa chica discutía con Sarah por un tal Johnny.»
+0FA82|«Ese hombre es muy raro. No parece trabajar, tiene mala mirada y dicen que se pasa el día encerrado en su piso.»
+0FAC3|«No lo sé.»
+0FAD2|«Esa mujer vino por aquí. Me preguntó si la noche en que murió la chica vi a alguien visitarla. Le dije que no. ¡No me paso la noche vigilando!»
+0FB3C|«Ah, ese ricachón que murió hace poco.»
+0FB57|«No lo sé.»
+0FB5E|«Sí. Dicen que es el novio de Franny, pero parecía estar loco por Sarah. Creo que Franny se dio cuenta.»
+0FBC0|«En mi piso, claro. Aunque, no sé por qué, esa noche no podía dormir. Estuve dando cabezadas hasta el amanecer.»
+0FBFA|«Pues no se me ocurre nada.»
+0FC0D|«¿Qué pasa con su madre?»
+0FC1E|«Yo respeto la intimidad de los inquilinos. Eso no se lo puedo decir.»
+0FC49|«¿Seguro de vida? ¿Es usted vendedor de seguros? Ya tengo uno, gracias.»
+0FC77|«¿Una herencia? Cuente, cuente.»
+0FC92|«Llevo un rato pensándolo: es usted clavado a mi primer amor. De verdad, se le parece muchísimo.»
+0FCC5|«Se lo digo solo a usted: sí lo vi. La noche que Sarah se suicidó, alguien entró en su piso. No quería líos en el edificio y no se lo dije a la policía.»
+0FD28|«¡Pero si es Sarah! ¿Por qué tiene esta foto? ¡Ah, ya lo entiendo! Usted era su novio.»
+0FD5D|«El M&M es donde trabajaba Sarah.»
+0FD72|«¿Qué pasa con eso?»
+0FD80|«Vaya, qué recuerdos. ¡Es una caja de música Laurie! Cuando yo era joven estaba muy de moda. Todas las chicas tenían una.»
+0FDCE|«¿Qué es eso?»
+0FDD7|«No lo sé.»
+0FDE2|«No es la llave de este edificio.»
+0FDF1|«Sarah no fumaba.»
+0FE02|«¿Qué es eso?»
+0FE10|El hombre miraba fijamente a J.B. con ojos fríos.
+0FE28|El hombre parecía algo asustado.
+0FE3D|Sus ojos brillaban como si quisieran decir algo.
+0FE5B|«......»
+0FE61|«... ¿Qué... quiere?»
+0FE6D|«...»
+0FE73|«......»
+0FE7B|«Ya le he contado todo lo que tenía que contar.»
+0FE8E|«... Dick... Baker.»
+0FE9C|«...»
+0FEA6|«... Richmond...»

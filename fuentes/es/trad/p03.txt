@@ -1,0 +1,240 @@
+11B09|«¿Qué es?»
+11B12|Parecía una mujer tranquila, pero de carácter firme.
+11B2C|Ella miraba fijamente a J.B.
+11B42|Selina Brown tenía una mirada algo inquieta.
+11B60|«¿Quiere preguntarme por Sarah Shields? ¿Quién es usted? ¿Un policía de Liberty Town...? Ya veo, el señor Harold.»
+11BA0|«¿Qué quiere ahora...?»
+11BAD|«Es usted.»
+11BB5|«¿De qué se trata?»
+11BC1|«¿Tiene prisa? Ahora mismo estoy muy ocupada.»
+11BDA|«Ya no tengo nada más que contarle.»
+11BF3|«Selina Brown.»
+11C00|«30 años.»
+11C09|«Acabo de abrir esta tienda.»
+11C1D|«Grupo A.»
+11C25|«Vivo sola, a mi aire.»
+11C34|«Soy de Queens.»
+11C40|«He abierto esta tienda yo sola, con mucho esfuerzo. Es mi tesoro.»
+11C6B|«Aún no me creo que Sarah haya muerto. Fue algo muy triste. A Richard le impresionó mucho el suicidio repentino de su hija.»
+11CB2|«La vi varias veces. Era una chica muy guapa.»
+11CD7|«Sarah se suicidó. ¿No basta con eso?»
+11CF1|«No lo sé.»
+11CF7|«Reencontrarse con su hija tras más de diez años y que se suicidara fue un golpe enorme para él. Su dolor es inmenso.»
+11D38|«¡Richard no ha hecho nada!»
+11D49|«No lo sé.»
+11D53|«No conozco... a ese hombre.»
+11D60|«No lo sé.»
+11D66|«Es la compañera de piso de Sarah, ¿no? ¿Qué le pasa?»
+11D84|«No lo sé.»
+11D97|«Una mujer normal y corriente.»
+11DA4|«Solo he oído su nombre.»
+11DB9|«... No, no lo conozco.»
+11DC5|«Es el novio de Franny. Trabaja para Richard.»
+11DEA|«No lo sé...»
+11DF2|«Sí, es amiga mía. ¿Qué le ha contado Nancy?»
+11E29|«Aquella noche estuve todo el tiempo con Richard.»
+11E41|«... No he hecho nada raro.»
+11E58|«No lo sé.»
+11E66|«Acabo de abrir, todavía no puedo decir nada.»
+11E82|«Richard es muy cariñoso. Se está tomando en serio lo de casarnos.»
+11EAD|«La madre de Sarah... No, no sé nada.»
+11EC4|«¡Richard no le debe dinero a nadie!»
+11EEB|«N-no, nada...»
+11EF4|«No tengo nada que contarle.»
+11F07|«Es Sarah.»
+11F0E|«No lo sé.»
+11F12|«Una carta de Claudia Shields... Así que estaba en Manhattan.»
+11F39|«Esta caja de música la tienen en cualquier tienda de antigüedades.»
+11F61|«No lo sé.»
+11F67|«Pues...»
+11F6D|«No lo sé.»
+11F7F|J.B. examinó la cama. Bajo la almohada apareció un pastillero redondo con pastillas blancas.
+11FB5|No encontró nada que pudiera servir de pista.
+11FCD|J.B. examinó la mesilla, pero no parecía haber pistas.
+11FEF|J.B. se guardó en el bolsillo el pastillero con las pastillas blancas.
+1200C|J.B. registró el escritorio del rincón. Abrió los cajones uno a uno y en el último encontró una carta dirigida a Sarah J. Shields.
+12064|No encontró pistas del caso.
+12075|J.B. echó un vistazo al pequeño escritorio del rincón, pero no parecía haber nada útil.
+120AA|El remitente era Claudia Shields... J.B. se fijó en el nombre y se guardó la carta.
+120DB|J.B. examinó el suelo del cuarto de Sarah. Debajo de la cama encontró un cigarrillo.
+12107|No encontró nada relacionado con el caso.
+1211D|A J.B. no le pareció que hubiera nada útil.
+1213A|El cigarrillo era un Camel.
+12148|No encontró ninguna pista.
+12156|J.B. miró fijamente la ventana por la que saltó Sarah. Las marcas del marco parecían de un golpe.
+1218B|J.B. registró el cuarto de arriba abajo. Detrás de un jarrón, encima de la cómoda, encontró una llave.
+121CE|Buscó, pero no encontró nada.
+121DC|J.B. no sabía qué examinar.
+121F5|¿De qué será esta llave? J.B. la cogió.
+12211|Nadie había tocado el cuarto de Sarah desde el suceso.
+1222F|J.B. llegó al East Village, donde se reúnen artistas y bohemios.
+12250|J.B. paseó entre tiendas punk y de ropa usada, pero no vio nada relacionado con el caso.
+12286|J.B. llegó a la vistosa avenida que cruza Manhattan de norte a sur.
+122A7|J.B. llegó al restaurante para ver a William Shields.
+122C5|J.B. buscó a un hombre mayor dentro del local y se le acercó.
+122DE|«Bienvenido.» Apareció William Shields.
+122FB|J.B. salió del local.
+12308|J.B. llegó ante un hotel de aspecto tranquilo.
+12321|J.B. fue a la habitación de Margaret Morris.
+1233E|J.B. salió del hotel.
+1234D|J.B. llegó a una tienda de discos del East Village.
+12368|Se le acercó el dependiente, un joven de pelo largo.
+12382|«Es usted.»
+1238D|J.B. salió de la tienda de discos.
+1239E|J.B. estaba ante el estudio de baile.
+123B2|La sala estaba llena de chicas en malla. J.B. preguntó por Barbara Lane.
+123E1|Allí estaba Barbara Lane.
+123EE|J.B. vio a Barbara en plena clase y se acercó.
+12409|J.B. salió del estudio de baile.
+12419|J.B. llegó a un club de Broadway.
+1242B|J.B. fue al M&M dispuesto a acorralar al sospechoso.
+12441|Al ver a J.B., se le acercó un camarero negro.
+1245F|«Bienvenido.»
+1246D|J.B. se marchó del M&M.
+1247C|J.B. fue al teatro de Broadway a ver a Andy Moore.
+1249C|«Andy Moore oculta algo», pensó J.B.
+124BC|J.B. buscó a Andy Moore en el teatro. Estaba en un camerino, entre bastidores.
+124E5|J.B. fue al camerino.
+124F5|J.B. salió del teatro.
+12506|J.B. llegó ante un edificio con el cartel "Los mayores almacenes del mundo".
+12526|J.B. fue a la sección donde trabaja Ann Murphy. Al verlo, alguien se le acercó.
+12554|J.B. encontró a Ann Murphy.
+12568|J.B. salió de Macy's.
+12579|J.B. llegó a la oficina de Houston.
+1258D|J.B. fue a la oficina de Houston. Salió un hombre bajito de mediana edad.
+125AF|«Vaya, es usted...»
+125BE|J.B. salió del oscuro edificio.
+125CF|Ella miraba a J.B. con una sonrisa tranquila.
+125ED|La madame del club llevaba joyas lujosas.
+12607|Lauren Bennett sonreía, pero su mirada era fría.
+1262E|«Bienvenido. ¿Quiere preguntar por Sarah? ¿De qué se trata?»
+12656|«Bienvenido.»
+1266B|«Si puedo serle de ayuda...»
+12660|«¿Algo más...?»
+12680|«Sobre Sarah ya no tengo nada más que contarle.»
+1269C|«¿Cómo se llama usted? Ah, el señor Harold. Yo soy Lauren Bennett.»
+126CB|«No estoy en edad de decirlo.»
+126E0|«Este local cumple un año. Soy una mujer de la noche que vende sueños disueltos en alcohol.»
+12716|«¿Y para qué quiere saberlo?»
+12729|«No tengo a nadie. Una mujer sola lo tiene difícil en esta ciudad.»
+1274B|«De Chicago.»
+12753|«Si se lo cuento, se aburrirá...»
+12766|«Sí, Sarah Shields trabajaba aquí. Pero se suicidó la noche del 9.»
+12796|«Hablaba poco y era muy tranquila. No me di cuenta de que sufriera tanto. Si me lo hubiera contado, quizá no habría pasado.»
+127F6|«La única Sarah Shields que conozco es la que tocaba el piano aquí.»
+1281C|«Vaya, así que es amigo del señor Guilford.»
+12835|«El señor Christie es cliente de toda la vida. Pero hasta que pasó aquello no sabía que era el padre de Sarah. Ninguno me dijo nada.»
+12891|«Soy una mujer como cualquier otra.»
+128A3|«¿Ha hecho algo Roberta?»
+128B4|«Roberta no ha hecho nada.»
+128C4|«Es un cliente. Por cierto, le gustaba Sarah, porque una vez me preguntó dónde vivía.»
+12901|«No sé de quién me habla...»
+12911|«Ya me acuerdo. Una vez vino con el señor Lawrence Bloom. Se refiere a él, ¿verdad?»
+1294B|«No lo sé.»
+12956|«Sí, es cliente. Pero últimamente está ocupado con su nueva obra y apenas viene.»
+12992|«Es la secretaria del señor Moore.»
+129A1|«Viene de vez en cuando, recomendada por el señor Moore.»
+129BD|«Creo que no lo conozco.»
+129D6|«En vida fue un cliente muy fiel.»
+129EE|«El presidente Bloom ha fallecido.»
+12A06|«¿La madre de Sarah...? No sé nada de ella.»
+12A24|«No lo sé.»
+12A30|«¿Se refiere al agente, el señor Houston?»
+12A48|«Entre mis clientes no hay nadie así.»
+12A65|«Pues no lo sé.»
+12A70|«Trabaja muy bien.»
+12A88|«Ese día Sarah llamó para decir que no venía. Sí, esa noche yo estuve aquí, claro.»
+12ABC|«Sarah me dijo que no se encontraba bien. Me preocupé y pensé en ir a verla, pero se hizo muy tarde y no fui.»
+12B04|«Pues no se me ocurre nada.»
+12B1A|«Dicen que buscaba... a su madre.»
+12B30|«Sí, era muy trabajadora.»
+12B45|«¿De qué me habla? No entiendo nada.»
+12B5E|«Señor Harold, ¿qué insinúa?»
+12B70|«Nos va bastante bien, gracias.»
+12B83|«Es un pasado triste para mí. No me haga recordarlo.»
+12BA8|«¿De qué me habla?»
+12BB4|«La herencia de los Bloom no tiene nada que ver conmigo.»
+12BD2|«Sarah... No, nada.»
+12BE6|«Nada más...»
+12BF3|«Esta chica tenía de verdad una mirada triste.»
+12C0C|«Eso es de este local. ¿Por qué lo tiene usted...?»
+12C26|«¿Una carta de la madre de Sarah...? Es verdad, Sarah buscaba a su madre.»
+12C54|«¿Qué pasa con esto?»
+12C67|«¿No son somníferos? Antes de suicidarse, Sarah decía que últimamente dormía muy mal.»
+12C9C|«No sé qué es esto.»
+12CAF|«Yo solo fumo Eve.»
+12CBE|«¿Qué pasa con esto?»
+12CCC|Era un hombre alto que parecía mirar a J.B. desde arriba.
+12CE6|Miraba a J.B. sin mover un músculo de la cara.
+12CFD|Roberta Banzetti evitaba mirar a J.B. a los ojos.
+12D1D|«Bienvenido.»
+12D27|«¿Qué desea?»
+12D33|«¿Algo más?»
+12D3C|«¿Qué ocurre?»
+12D45|«No tengo nada que decir.»
+12D50|«Roberta Banzetti.»
+12D5F|«40 años.»
+12D68|«Soy el camarero.»
+12D70|«Grupo B.»
+12D77|«Estoy solo.»
+12D7F|«Soy un inmigrante italiano.»
+12D90|«No tengo nada que contar...»
+12DA4|«Trabajaba aquí, pero se suicidó la noche del 9.»
+12DC1|«No tengo nada que contarle.»
+12DD2|«Sarah ha muerto. No tengo nada que contarle.»
+12DEE|«Es cliente de la casa.»
+12DFB|«Viene de vez en cuando.»
+12E0A|«La madame quería a Sarah como a una hija.»
+12E29|«Solo soy el camarero.»
+12E3A|«Es un cliente.»
+12E44|«No lo sé.»
+12E52|«Es un cliente.»
+12E5C|«Es la secretaria del señor Andy Moore.»
+12E73|«Ha venido alguna vez.»
+12E8A|«No lo sé.»
+12E90|«Dicen que ha fallecido.»
+12EA3|«No lo sé.»
+12EC1|«Es un charlatán. No haga caso de sus tonterías.»
+12EE8|«La madame ha salido.»
+12EF6|«La noche del 9 estuve trabajando aquí.»
+12F0D|«Ni la madame ni yo salimos a ninguna parte.»
+12F22|«No lo sé.»
+12F30|«Nunca le oí hablar de su madre.»
+12F45|«Tocaba mal el piano, pero era muy trabajadora.»
+12F60|«¿De qué me habla? No entiendo nada...»
+12F77|«Ya basta. Haga el favor de marcharse.»
+12F8F|«Este local ofrece un servicio honrado.»
+12FAB|«Yo no tengo deudas, como el señor Christie.»
+12FCF|«Si ya ha terminado, márchese.»
+12FE6|«Es una foto de Sarah.»
+12FF0|«Esto es del local... ¿Por qué lo tiene usted?»
+13015|«No tengo nada que contarle.»
+1302D|«No lo sé.»
+1303F|Parecía un hombre muy hablador.
+1304D|Matt Smith miraba a J.B. con cara simpática.
+13069|«Bienvenido. Vaya, ¿no viene a tomar algo? ¿Quiere saber de Sarah? ¿Y usted quién es?»
+130A1|«Hombre, es usted.»
+130AD|«¿De qué se trata?»
+130B9|«Me llamo Matt Smith. ¿Y usted? J.B. Harold, ¿eh? Me acordaré.»
+130EE|«22.»
+130F4|«Camarero, ya lo ve.»
+13103|«Grupo A. Y le aviso: no tengo sida.»
+1311A|«Tengo a mi vieja.»
+13124|«De Harlem.»
+1312B|«Dejé el instituto y casi me echo a perder, pero mi vieja enfermó. Aunque no lo parezca, ahora voy por el buen camino.»
+1316C|«¡Quién iba a decir que Sarah moriría! Entró aquí hace unos 3 meses. Tocaba ese piano de ahí. ¿La conocía?»
+131C3|«No sé qué le preocupaba, pero morirse no arregla nada. Era una buena chica.»
+131F4|«Entre nosotros: cuando avisaron de la muerte de Sarah, al señor Banzetti le cambió la cara. ¡Con lo impasible que es! Me dejó de piedra.»
+1324E|«Sí, es cliente. ¿Es amigo suyo? Ahora que lo dice, desde que murió Sarah no ha vuelto.»
+13282|«Sí, fue el cliente que trajo a Sarah aquí. Dice ser prestamista, pero es un tacaño con las propinas. El peor cliente.»
+132CE|«La madame está muy triste por Sarah. La cuidaba como una madre.»
+132FB|«Oiga, ¿ha hecho algo la madame?»
+1330D|«Es el camarero. No lo diga muy alto, pero no lo trago. Es italiano y aun así es muy sombrío y difícil de tratar.»
+1334F|«No le habrá dicho algo que enfade al señor Banzetti, ¿verdad? Lleva un rato de mal humor.»
+13384|«Ese viene mucho. Es el heredero del imperio Bloom, va sobrado de dinero. Él de juerga con chicas jóvenes, y yo aquí de camarero.»
+133D8|«Es abogado. Viene a veces. Si la madame no le hace caso, se pone de mal humor.»
+13407|«Sí, la compañera de piso de Sarah. Vino una vez, me llamó por la puerta de atrás y me preguntó a qué hora salía Sarah. Una mujer rara.»
+13471|«No conozco a ese hombre.»
+1347E|«Un productor de Broadway. Dicen que tiene una oficina en la Quinta Avenida, "Big Apple".»
+134B5|«La secretaria de Andy Moore.»
+134C6|«Soy fan de esa actriz. ¡Qué mujer! ¿Por qué discutiría con Andy Moore la noche del 9?»

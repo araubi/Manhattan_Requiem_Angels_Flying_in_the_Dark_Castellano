@@ -1,0 +1,240 @@
+18809|«Eric Hall. ¿Y usted? ¿J.B. Harold?»
+18828|«24.»
+1882E|«Trabajo en un hotel del East Village.»
+18842|«Grupo B.»
+18848|«Vivo solo.»
+18853|«Nací en Brooklyn.»
+18862|«Vine a esta ciudad a los 18. Sarah y yo somos huérfanos. Nos conocíamos desde niños. Yo quería a Sarah. Pero ella...»
+188B1|«Sarah ha muerto. Ayer. Se tiró por la ventana y murió.»
+188D6|«Sarah se fue sin decirnos nada, ni a mí ni a su mejor amiga, Grace Jackson, y luego murió...»
+1890D|«¿Conocía a Sarah? Si sabe algo, cuéntemelo. No entiendo por qué murió. Si quiere registrar el cuarto, adelante. Si eso sirve de algo...»
+18970|«No lo sé.»
+18993|«El productor de la obra de Broadway a cuya audición se presentó Sarah. Si yo hablaba mal de él, Sarah se enfadaba.»
+189D6|«Esa mujer vino a verme cuando Sarah desapareció y me preguntó por ella.»
+18A02|«No lo sé.»
+18A14|«Una amiga de Sarah. Su marido vende seguros y no para de insistir en que te hagas uno.»
+18A41|«Trabaja en un restaurante de Chinatown. Es camarera en el "Ching Ki", cerca de Canal Street.»
+18A80|«Sí, ese policía me dijo que si quería verle, fuera a un bar de Greenwich Village llamado "Wonder Up".»
+18AD2|«La noche del 9 me quedé a dormir en el trabajo. Sarah desapareció ese día.»
+18AFC|«No entiendo por qué murió Sarah.»
+18B1B|«Sarah cambió por completo en esta ciudad...»
+18B35|«No me creo que Sarah se suicidara. Alguien la mató.»
+18B5F|«Sarah se presentó a esta audición de Broadway. Decía que estaba segurísima. Pero no lo consiguió.»
+18B9C|«¿Un seguro de vida? Me contó que una amiga casada con un vendedor de seguros le había pedido algo.»
+18BDF|«Cuando murió Sarah vino un policía. Un inspector negro, Bernard Armstrong. Pero es un borracho; quién sabe si investigará en serio lo de Sarah.»
+18C3B|«¿Usted también es policía? Si lo es, investigue lo de Sarah. Seguro que hay un culpable.»
+18C6F|«No lo sé.»
+18C74|«¿El M&M? Una vez Sarah me contó que alguien la había llevado a ese local.»
+18CA8|«¿Así que hay alguien con el mismo nombre que Sarah? La Sarah que vivía aquí es Sarah O. Shields. La O es de Olive.»
+18CDC|«No lo sé.»
+18CE2|«La audición a la que se presentó Sarah.»
+18CF3|«No lo sé.»
+18CF7|«Sarah empezó a tomar cocaína sin que yo me diera cuenta.»
+18D11|«Dijo que se lo habían regalado. Quizá quien le regaló ese perfume a Sarah sepa algo.»
+18D4C|«No lo sé.»
+18D57|«Sí, Sarah quería el papel principal de esa obra.»
+18D72|«No lo sé.»
+18D7A|Vestida con un traje de Calvin Klein, tenía todo el aspecto de una mujer de carrera.
+18DA7|Ella no parecía alegrarse de ver a J.B.
+18DC6|«¿Quién es usted? Ah, J.B. Harold. Si es sobre Andy Moore, hable conmigo.»
+18DFE|«El señor Harold, ¿verdad?»
+18E09|«¿Qué desea?»
+18E15|«No creo que tenga nada que hacer aquí.»
+18E23|«¿De qué quiere hablar?»
+18E2D|«No tengo nada que decir.»
+18E36|«Diane Mueller.»
+18E43|«¿Cuántos me echa?»
+18E4F|«Soy la representante de Andy Moore.»
+18E66|«Grupo A.»
+18E6C|«Soltera, por desgracia. Mis padres viven en Washington.»
+18E8A|«De Richmond.»
+18E93|«Llevo 5 años llevando la carrera de Andy.»
+18EB2|«¿Sarah Shields? ¿Quién será?»
+18EC6|«Quizá estuviera en la audición, pero no la recuerdo.»
+18EE6|«¡Ya le he dicho que no lo sé!»
+18EF7|«No pienso tratar con periodistas.»
+18F12|«Lo siento, no lo sé.»
+18F1F|«La madame del M&M.»
+18F2E|«¿Quién será?»
+18F3D|«No lo sé.»
+18F50|«Andy está en el "Teatro Broadway", preparando su nueva obra. No le moleste con tonterías.»
+18F94|«¿Qué clase de persona le parezco?»
+18FAA|«La actriz protagonista de la nueva obra. Ella también está con los últimos ensayos.»
+18FD0|«No lo sé.»
+18FD7|«No tuve ocasión de conocerlo, pero dicen que era un empresario extraordinario.»
+18FFB|«No lo sé.»
+19002|«En esta ciudad hay innumerables jóvenes que quieren ser músicos.»
+19029|«Allen es el agente de la nueva obra.»
+19041|«N-no conozco a esa persona.»
+1904F|«No lo sé.»
+19056|«¿Qué? ¿Esa señora es la hermana de Andy? No lo sabía y la eché de aquí. ¿Qué hago ahora...?»
+1909C|«¿Qué hice la noche del 9? No creo que tenga obligación de contestarle.»
+190CA|«¿Busca algún escándalo de Andy? Qué hombre tan grosero.»
+190EC|«¡¿Cómo quiere que yo sepa eso?!»
+19104|«No se preocupe por nosotros: a esta oficina le va muy bien.»
+1912A|«Como la obra era de Andy, a la audición vinieron muchísimas chicas.»
+19159|«Nada. ¿Qué insinúa?»
+1916F|«Es la historia de amor de unas jóvenes de la gran ciudad, vista por un ángel que baja a Manhattan. Será una obra preciosa.»
+191AD|«No sé nada de eso.»
+191B9|«¿De qué habla?»
+191C3|«De momento no tengo intención.»
+191DC|«¿Ya ha terminado? Pues váyase.»
+191F9|«Pues no lo sé.»
+19201|«¿Qué pasa con esto?»
+19213|«Es igual que un objeto de atrezo de la nueva obra.»
+1922F|«¿Qué pasa con eso?»
+1923A|«No tengo nada que decir.»
+19249|«Váyase.»
+19254|«¿Qué pasa con este perfume? ¿Cómo? ¿Estaba en el piso de Sarah O. Shields...?»
+1927B|«No lo sé.»
+19285|«Es el guion de "Angel". ¿Dónde lo ha conseguido?»
+192A5|Aquel hombre tenía un aire inquietante.
+192C0|Los ojos de Norman Sleazy brillaban con dureza.
+192DD|«¿Quién es?»
+192E3|«¿Qué?»
+192ED|«¿Qué quiere...?»
+192FB|«¿J.B. Harold? Yo soy Norman Sleazy.»
+19313|«¿Y para qué quiere saber eso?»
+19321|«Ha venido sabiendo a qué me dedico, ¿no?»
+1933F|«Eso da igual.»
+1934A|«Qué preguntas más tontas.»
+1935B|«Nací y me crié en esta ciudad, claro.»
+1936F|«Eso no se le cuenta a nadie.»
+19385|«No conozco a esa mujer.»
+19390|«¿Qué ha hecho esa mujer?»
+1939E|«Le diré solo una cosa. En un local de Broadway hay timbas de póquer a escondidas. Sarah lo sabía. Es la verdad, je, je...»
+193F5|«No lo sé.»
+1941A|«Sí, lo conozco. Es un buen cliente.»
+1942F|«Si esa mujer sigue con hombres como Moore, acabará mal.»
+19454|«Una mujer de carácter.»
+19461|«No lo sé.»
+19467|«No trato con gente de ese mundo.»
+1947D|«No lo sé.»
+19483|«Ese tipo es un rata.»
+19491|«¿Conoce usted al viejo Armstrong...?»
+194C5|«Lo que yo haga y dónde no es asunto suyo.»
+194E5|«No puedo decir más. En mi mundo hay unas reglas.»
+1951E|«No tengo nada que contarle.»
+19531|«No le conozco.»
+1953C|«Aunque supiera qué es esto, no pienso decírselo.»
+19561|«No lo sé.»
+19570|«Por recomendación de Moore, le vendí cocaína a una chica joven. ¿Es eso lo que quiere saber?»
+1959D|«No lo sé.»
+195AF|Él dejó su trabajo un momento y miró a J.B.
+195D4|«¿J.B. Harold? Ah, usted es el amigo de Pete.»
+195F1|«Ah, ¿busca a Pete?»
+19604|«¿De qué se trata?»
+19614|«Soy Arnold Young. Encantado.»
+19626|«32 años.»
+1962E|«Trabajo en la misma redacción que Pete.»
+19644|«Grupo A.»
+1964C|«Mi mujer y una hija.»
+1965B|«Soy de Filadelfia.»
+19670|«Llevo teatro, como Pete. Yo soy mayor, pero en esta revista él tiene más antigüedad.»
+196B0|«¿Sarah Shields? No, no la conozco. ¿Qué le pasa?»
+196CD|«¿Cómo? ¿Que quizá la mataron? ¿Está investigando ese caso?»
+196F8|«Está trabajando en el despacho del fondo. ¿Quiere que le avise?»
+1971A|«La verdad, señor Harold, corren malos rumores sobre él. Parece que está enganchado al juego y debe dinero a mucha gente.»
+19762|«No lo sé.»
+19781|«Un director que está despuntando.»
+19797|«La secretaria de Andy Moore. Dicen que es muy lista. Desde que trabaja con ella, Moore triunfa. Hasta tapa los escándalos. Una mujer dura.»
+197E4|«Es actriz.»
+197EE|«No lo sé.»
+197F5|«El presidente del imperio Bloom. Murió el día 1 de este mes. Si quiere saber de él, lea los periódicos de esos días.»
+19834|«No lo sé.»
+19843|«Un crítico teatral famoso. Lo conozco desde mi anterior empresa. Es una gran persona.»
+19875|«¿Quiere ver al señor Dixons? Si quiere, se lo presento. Su oficina está en el West Side. Recibe a poca gente, pero con una recomendación quizá le vea.»
+198EA|«Señor Harold, Pete no está...»
+198FE|«¿La noche del 9? Trabajé hasta tarde. Por cierto, Pete también se quedó, porque tenía trabajo pendiente.»
+19941|«Creo que el artículo sobre esa obra lo lleva Pete.»
+19977|«Últimamente Pete está decaído. Me preocupa, pero a mí no me cuenta nada.»
+199AA|«¿Esta es Sarah Shields?»
+199B9|«Ah, Pete tenía uno igual.»
+199D5|«No lo sé.»
+199E6|«Es el reloj que se regaló en el aniversario de la revista.»
+19A07|«No lo sé.»
+19A17|J.B. examinó con cuidado la cama. Junto a la almohada había un frasquito de perfume.
+19A45|No encontró nada que sirviera de pista.
+19A5A|No parecía haber nada sobre la cama.
+19A6F|J.B. cogió el perfume.
+19A7B|Junto a la pared había una mesita. Sobre ella, una caja de música de hojalata en forma de corazón.
+19AA4|No había nada sobre la mesa.
+19AB4|No había nada que llamara la atención.
+19AC3|J.B. se metió la caja de música en el bolsillo de la chaqueta.
+19AD6|J.B. se agachó a mirar el suelo. Debajo de la cama había algo. Parecía una cucharilla.
+19B08|No encontró más pistas.
+19B17|J.B. miró el suelo por allí, pero no encontró nada.
+19B30|Era una cucharilla de forma rara. ¿Para qué servirá? J.B. se la guardó en el bolsillo.
+19B63|En la ventana había cortinas rosas. Al examinarlas, J.B. vio brillar algo detrás. Era un reloj.
+19BA4|No parecía haber nada junto a la ventana.
+19BB7|Sarah O. murió al caer por esta ventana... J.B. se quedó un rato mirando la calle.
+19BE5|J.B. cogió el reloj.
+19BF6|En la silla junto a la ventana, J.B. encontró una especie de postal. Ponía "Tarjeta de audición".
+19C34|No encontró ninguna pista.
+19C43|A J.B. no le pareció que hubiera nada útil.
+19C5E|J.B. se la guardó en el bolsillo.
+19C6F|El cuarto de Sarah O. estaba tal como lo dejó al morir.
+19C8C|«La causa de la muerte fue fractura de cráneo, pero no se sabe si el cuerpo tenía marcas sospechosas.»
+19CB8|«J.B., ya han publicado la autopsia de Sarah. No había restos de veneno.»
+19CE0|«A Sarah la empujaron, ¿verdad?»
+19CF0|«La noche del 9, sobre las 2 de la madrugada.»
+19D0B|«En la calle, frente a los "Apartamentos Higgins" del SoHo, donde vivía Sarah.»
+19D2D|«La encontró Dick Baker. Vive en el edificio de enfrente del de Sarah.»
+19D59|«Sarah llevaba un vestido blanco. Murió con una caja de música bien agarrada en la mano derecha.»
+19D89|«¿No estaría Sarah con alguien?»
+19DA3|«¿Quién sería la sombra que vio Dick Baker?»
+19DC1|«De momento, nada.»
+19DD0|«Le he pedido a Catherine que investigue a fondo a la madre de Sarah. Ojalá saque algo.»
+19E09|«¡J.B., novedades! Catherine ha enviado una copia de la partida de nacimiento de Sarah J.» Y Jud le dio a J.B. una hoja de papel.
+19E4D|«Es un hecho que Sarah O. desapareció sin decir nada a nadie.»
+19E6C|«Lo que hizo el día 9 no está nada claro. Nadie sabe a qué hora ni adónde salió.»
+19EA2|«No está claro.»
+19EB0|«Esto tampoco es un simple suicidio. ¿No crees, J.B.?»
+19ED2|«Dicen que Sarah N. murió agobiada por preparar su papel en la obra.»
+19EF8|«He preguntado a sus compañeros: los ensayos iban bien y no la notaban así.»
+19F28|«Sarah O. y Sarah N. se presentaron a la audición de la misma obra. Falta saber qué tiene que ver eso con el caso de Sarah J.»
+19F66|«Por ahora no puedo decir nada.»
+19F7C|«Mark Bennett era un compositor prometedor, pero murió de forma trágica a los 26. Lo mataron de una puñalada en el pecho.»
+19FB5|«Entonces se acusó a su mujer, Lauren, y la juzgaron, pero salió absuelta. Al final nunca se encontró al culpable.»
+19FFE|«Creo que en el pasado de Lauren Bennett hay algo que la une a Sarah J.»
+1A02B|«¿Sabrá Lauren Bennett quién mató a Mark?»
+1A053|«Hace casi 40 años, secuestraron a la única hija de Lawrence Bloom. El secuestrador pidió un rescate, pero no se presentó a la entrega y la niña nunca volvió.»
+1A0A1|«Lawrence, que tenía una fábrica de juguetes, hizo una cajita de música de hojalata pensando en su hija. La llamó "Laurie", como ella. Fue un éxito explosivo.»
+1A10E|«Desde entonces, Bloom & Co. no paró de crecer. Dicen que el imperio Bloom de hoy existe gracias a la "caja de música Laurie".»
+1A15A|«Esa es la cuestión.»
+1A169|«El caso nunca se resolvió.»
+1A17C|«¿Es amigo tuyo, J.B.? Siendo periodista, quizá sepa algo.»
+1A1A3|«J.B., siento sospechar de tu amigo, pero ¿no estará metido en este caso?»
+1A1D4|«Quién iba a decir que él mató a Sarah. J.B., me imagino cómo te sientes.»
+1A1FD|«El padre de Sarah. Tiene una casa de préstamos en la Quinta Avenida.»
+1A21C|«Es verdad que la tienda de Christie va mal. Falta saber de dónde salió el dinero para la tienda de Selina.»
+1A256|«¿Así que quien manejaba a Christie era Leonard Bloom?»
+1A276|«La dueña del "Club M&M", donde trabajaba Sarah.»
+1A28F|«Parece que oculta algo sobre Sarah.»
+1A2A9|«¿Que Lauren Bennett ha desaparecido? J.B., ¿es eso cierto?»
+1A2CC|«Parece que Lauren Bennett confía en él. Es muy discreto.»
+1A2F1|«Parece que Banzetti tiene algo que esconder.»
+1A30E|«Así que en el M&M organizaban timbas de póquer con este hombre.»
+1A330|«El nieto de Lawrence Bloom. Su padre, Charles, fue adoptado por el presidente, que no tenía hijos, para heredar el negocio. Aunque no valía para empresario y nunca llegó a presidente.»
+1A383|«Es un hombre de cuidado, J.B.»
+1A394|«Si la herencia de Lawrence Bloom no pasa a él...»
+1A3AC|«El abogado de la familia Bloom. Parece que lleva todo lo relacionado con la herencia.»
+1A3DB|«Parece que este abogado también es habitual del M&M.»
+1A3F1|«La compañera de piso de Sarah.»
+1A3FD|«Franny tenía celos de Sarah... ¿Es eso, J.B.?»
+1A41A|«J.B., qué difícil es entender a las mujeres.»
+1A431|«Yo también fui a verlo. Un tipo raro. No me contó nada.»
+1A452|«J.B., ¿crees que ese hombre vio algo?»
+1A471|«Quizá aún queden hombres como él en esta ciudad.»
+1A490|«Un productor de musicales en alza. No le faltan rumores de faldas.»
+1A4BB|«¿Será este el hombre con el que salía Sarah O.?»
+1A4DA|«¿Conocía Moore el pasado de Mark Bennett?»
+1A4F6|«La secretaria de Andy Moore.»
+1A505|«¿Una mujer capaz de tapar escándalos por Moore?»
+1A522|«Actriz desde hace 5 años; va a actuar en la nueva obra de Moore.»
+1A546|«¿Matar a Sarah por un papel...? ¿Puede ser?»
+1A567|«Así que la causa del suicidio de Sarah N. Shields era ella.»
+1A582|«Parece que es la amante de Christie.»
+1A596|«¿El dinero de su tienda sale de Christie?»
+1A5B2|«El fundador del imperio Bloom. Parece que también era cliente del M&M.»
+1A5CE|«J.B., habría que investigar el secuestro de la hija de Lawrence Bloom. Quizá haya alguna pista.»

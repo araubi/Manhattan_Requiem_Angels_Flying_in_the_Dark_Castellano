@@ -1,0 +1,10 @@
+# pantalla de «Descansar» (sector 40h)
+083C9|-- DESCANSO --
+08545|Información
+0854A|Relaciones
+08550|Pistas
+08555|Interrogatorios
+0855A|Progreso
+086D1|Nombre
+086D7|Vive en
+086DD|Barrio

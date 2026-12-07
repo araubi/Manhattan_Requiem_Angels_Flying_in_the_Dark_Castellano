@@ -1,0 +1,240 @@
+14FB1|«Dicen que a Andy Moore le gustaba el talento de Sarah y que hasta se habló de cambiar a Barbara por ella en el papel principal.»
+14FEB|«Ni idea.»
+15001|«Un niño rico y tonto. Le tiró los tejos a Barbara y le dieron calabazas.»
+15029|«Ni idea.»
+15033|«Las chicas que se llaman Franny siempre tienen mala suerte con los hombres.»
+15053|«Ni idea.»
+1505D|«Un productor de Broadway. En número de conquistas no le gano. Trabaja mucho, pero se divierte más. Un tío listo.»
+150A2|«¿Sabe que dicen que Andy Moore es drogadicto?»
+150C2|«Barbara y Diane se pelean por Andy. No sé qué le ven a ese cuarentón.»
+150F7|«Si voy detrás de Barbara es porque quiero una oportunidad.»
+15118|«Ni idea.»
+1512A|«Ese me ha engañado muchas veces. Un viejo asqueroso. Tiene la oficina en un edificio cochambroso a las afueras de Broadway.»
+15162|«Un camello. Un tipo peligroso.»
+15189|«¿La noche del 9? A ver... Sí, estuve de juerga con Barbara. Estaba de mal humor y quería bailar, así que fuimos a la discoteca. Me costó aguantarla.»
+151EF|«Entre nosotros: dicen que Barbara usó trucos muy sucios para quitarse de en medio a sus rivales. Las mujeres dan miedo.»
+15231|«La obra en la que sale Barbara. Seguro que va a estar llena de escándalos.»
+1525C|«Si me da 100.000 dólares le digo dónde se juega. ¡Ja, ja! Es broma.»
+15291|«Por cierto, parece que Andy Moore ha cortado con la chica de pelo largo con la que salía. Hace tiempo que no la veo.»
+152D3|«Moore no quería que yo se lo chivara a Diane, y siempre que me veía me daba propina. Era un buen chollo.»
+15314|«No conozco a esta mujer.»
+15321|«Nunca he estado en ese sitio.»
+15330|«Yo no sé nada.»
+15343|«J.B., si quiere droga, vaya a ver a Norman Sleazy.»
+15364|«Barbara también tenía este perfume.»
+15376|«No es mío.»
+1537F|«Ni idea.»
+15388|«El guion de "Angel"... Hay quien mataría por conseguirlo.»
+153B2|«Las peleas de los ricos no van conmigo.»
+153CB|Parecía un hombre apocado.
+153DF|«¿Es usted quien quiere hablar conmigo? ¿Quién es? ¿J.B. Harold? No me suena ese artista.»
+1540E|«Vaya, es usted.»
+1541B|«¿Quiere algo?»
+15427|«Yo soy Allen Houston.»
+15438|«45.»
+1543E|«Soy agente de musicales. Si busca trabajo, traiga su currículum y dos fotos, y no olvide poner su agencia.»
+1547C|«¿Por qué me pregunta eso? Vaya, ¿no es usted artista?»
+1549E|«Mujer y tres hijos. Una familia feliz.»
+154B5|«De Queens.»
+154BD|«Llevo mucho en este mundo y tengo buen ojo. Tiene usted buena cara y es alto; llegaría lejos. ¿Por qué no firma con nosotros?»
+15506|«Pues no lo sé...»
+15512|«Nada de escándalos. Antes del estreno, no me venga con tonterías.»
+15538|«Sí, es verdad que una actriz del reparto, Sarah Shields, se suicidó, pero no tiene nada que ver con la obra.»
+15574|«Ese hombre vino aquí a informarse sobre "Angel". Publicamos el resultado de la audición en esa revista.»
+155B0|«No lo sé.»
+155B7|«La madame del M&M. Por cierto, Andy dice que trabajó con su difunto marido hace años. No lo parece, pero ya tiene sus años.»
+15614|«El camarero del M&M, ¿no?»
+15623|«No le conozco.»
+15630|«No lo sé.»
+1563F|«Andy es un buen socio. Su nueva obra va a ser un éxito. Volvió de Vietnam y entró tarde en este mundo, eso sí.»
+15678|«Tiene razón... Andy sigue enganchado a la droga. Se lo ruego, que esto quede en secreto. Por favor.»
+156B4|«Diane es un poco demasiado rígida.»
+156CC|«Esta obra también es la última oportunidad de Barbara. Ahí se juega ser o no ser una estrella.»
+156FB|«No lo sé.»
+1570C|«N-no lo sé. ¡No trato con hombres así!»
+15724|«Los jóvenes de hoy son increíbles. No se fíe de lo que diga ese mocoso.»
+15759|«Es el crítico. Si dice que algo es malo, la obra de Broadway baja el telón enseguida. Da miedo.»
+157A8|«¿La noche del 9? Estuve en la oficina de Andy preparando la nueva obra. Andy se levantó a mitad y tardó mucho en volver, así que se hizo muy tarde.»
+157FF|«En esta audición hubo muchas aspirantes. Y además dos con el mismo nombre... No, nada.»
+15839|«La verdad es que a Andy lo agobiaba una chica de la audición que no le dejaba en paz.»
+15864|«La nueva obra es buena. Será un éxito seguro. Siempre que el crítico Marlowe Dixons no la machaque en el periódico.»
+158A7|«Sí, es verdad que se habló de cambiar a la protagonista. Pero la candidata se suicidó, así que Barbara seguirá con el papel.»
+158EE|«¿De qué habla?»
+158F9|«Me va bien. Se me da muy bien formar a jóvenes estrellas.»
+1591E|«No quiero saber nada más de la guerra. Andy también lo pasó muy mal.»
+1594A|«Por cierto, hace un rato me crucé con la hermana de Andy delante de Big Apple. Andy no estaba y Diane la trató fatal. Salió enfadada y estuvo un rato quejándose.»
+159AD|«La hermana de Andy, Margaret Morris, ha venido de visita a Manhattan. Dijo que se aloja en el "Hotel Edison", en el East Village. ¿La habrá visto Andy?»
+15A12|«Es una chica en la que Andy se fijó. Le propuso presentarse a la audición, pero dijo que no le interesaba.»
+15A51|«¿Qué pasa con esto?»
+15A68|«N-no lo sé. Llévese eso de aquí.»
+15A80|«¿Qué pasa con esto?»
+15A93|«No lo sé.»
+15A9A|«El guion de "Angel". ¿De dónde lo ha sacado?»
+15AB4|«No quiero líos. No pienso meterme en la herencia de unos ricos.»
+15AD7|La mujer parecía sorprendida por la visita inesperada de J.B.
+15AFF|«¿Quiere saber de mi hermano? ¿De qué revista es? ¿Cómo ha sabido que soy la hermana de Andy Moore? Bueno, le contaré lo que quiera.»
+15B48|«Vaya, usted otra vez.»
+15B56|«¿De qué quiere hablar?»
+15B65|«Margaret Morris. Morris se escribe M-O-R-R... ¿No lo apunta? ¿Que no es periodista? Vaya. ¿Y quién es? Ah, el señor Harold.»
+15BBF|«Ejem... 50 años.»
+15BCB|«Ama de casa.»
+15BD1|«Grupo A.»
+15BD8|«Mi marido y tres hijos.»
+15BE6|«He venido de viaje desde Chicago.»
+15BF7|«¿De qué quiere que le hable?»
+15C08|«¿Sarah Shields? No conozco a nadie con ese nombre.»
+15C1A|«¡Ya me acuerdo de a quién se parecía la chica de la foto! A la señora Mary, la esposa del señor Lawrence Bloom.»
+15C54|«No lo sé.»
+15C77|«Yo hice de madre de Andy. Perdimos a nuestros padres de pequeños y lo pasamos muy mal. Por eso me alegra tanto ver a Andy triunfar.»
+15CD6|«Ah, esa mujer tan antipática de la oficina de Andy. Andy no debería tener una secretaria así. Cuando lo vea, se lo diré.»
+15D20|«No lo sé.»
+15D2B|«El presidente del imperio Bloom. Hace años trabajé en la compañía Bloom, en la fábrica de Chicago.»
+15D6C|«No lo sé.»
+15D73|«¿Mark Bennett? Sí, lo recuerdo. Trabajaba con Andy. Dicen que lo mató su mujer; fue un escándalo en su época.»
+15DD9|«¿La noche del 9? Llegué aquí ayer.»
+15DF6|«Es usted joven, es normal que no lo sepa. ¿No ha oído hablar del secuestro de la hija de Lawrence Bloom?»
+15E49|«Tengo muchas ganas de ver la nueva obra de Andy.»
+15E6A|«Esta cara me suena de algo...»
+15E7E|«No lo sé.»
+15E85|«¡Qué recuerdos! Es una caja de música Laurie, ¿verdad? La que se hizo famosa con el secuestro de los Bloom.»
+15EC6|«No lo sé.»
+15ED0|«No lo sé.»
+15EE5|J.B. llegó a la Quinta Avenida.
+15EFC|J.B. llegó a uno de los mejores barrios residenciales de la ciudad.
+15F16|J.B. se detuvo un momento ante el Museo Metropolitano, pero no estaba para turismo hasta tener alguna pista.
+15F4F|J.B. cruzó Central Park y llegó al West Side.
+15F6D|El verde de Central Park reconfortó a J.B., pero allí no había pistas del caso.
+15F9C|J.B. estaba en una esquina oscura y siniestra.
+15FBB|A J.B. no le apetecía meterse en esas calles.
+15FD4|J.B. llegó a la revista donde trabaja Pete.
+15FED|Pete tiene que ver con el caso... J.B. llegó a la revista.
+1600B|Al entrar J.B. en la oficina, se le acercó un hombre con gafas.
+16028|«Hola, señor Harold.»
+16033|J.B. salió.
+16040|J.B. llegó a la casa de préstamos del padre de Sarah.
+1605A|«Bienvenido.» Apareció un joven.
+1606E|«Vaya, es usted.»
+1607A|J.B. salió del local.
+16087|J.B. estaba ante la entrada de un edificio con una gran puerta de cristal.
+160A4|J.B. fue a la oficina de Big Apple. Al verlo, alguien se acercó.
+160C6|«¿Es usted?»
+160CF|Allí estaba Diane Mueller.
+160DE|J.B. se marchó de Big Apple.
+160F2|J.B. llegó a un piso de lujo del East Side.
+1610D|Salió un joven negro.
+1611B|«¿Usted? ¿Qué quiere?»
+1612C|J.B. salió.
+16137|J.B. llegó por fin a casa de Lauren Bennett.
+16157|J.B. salió.
+16164|J.B. llegó a la oficina del abogado Baker.
+1617A|El abogado se sorprendió con la visita inesperada.
+16196|J.B. bajó las escaleras.
+161A7|J.B. fue a la oficina del crítico teatral, en el West Side.
+161C7|J.B. vio a Marlowe Dixons gracias a la recomendación de Arnold Young.
+161E8|J.B. pidió una entrevista con Marlowe Dixons.
+16204|J.B. salió de la oficina del West Side.
+1621C|J.B. llegó al piso de Sarah O. Shields.
+1622E|J.B. llamó a la puerta. Salió un joven.
+16248|«¿Usted otra vez?»
+16252|J.B. salió.
+1625F|J.B. dio con la casa de Norman Sleazy.
+16277|Tras llamar varias veces, por fin salió alguien.
+16295|J.B. salió de la casa.
+162A3|Él miraba a J.B. con nostalgia.
+162BC|Pete tenía mala cara.
+162CE|Él parecía algo nervioso.
+162E3|«¡Hola, J.B.! ¡Cuánto tiempo!»
+162F4|«J.B., ¿qué pasa?»
+16300|«J.B., ¿ha pasado algo?»
+16310|«¿De qué se trata?»
+1631B|«J.B., ¿no me digas que has olvidado mi nombre? No tiene gracia.»
+16341|«Los mismos que tú: 29 este año.»
+16351|«Llevo la sección de teatro. Y quién iba a decir que serías policía. En la universidad decías que nunca harías el mismo trabajo que tu padre.»
+1639E|«Grupo O.»
+163A5|«Mis padres están bien, gracias. No me he casado. Con este horario no hay manera de tener citas. J.B., tú también sigues solo, ¿no?»
+163EF|«Hablando contigo me siento como en la universidad. Por cierto, el verano de segundo viniste conmigo a casa, en Connecticut.»
+16441|«Al terminar la carrera me hice periodista y aquí estoy. Llevo 5 años viviendo en esta ciudad.»
+16474|«¿Sarah Shields? ¿Qué le pasa a esa persona?»
+16489|«O sea, que investigas a esa Sarah con tus antiguos compañeros. Si puedo ayudarte en algo, cuenta conmigo.»
+164D0|«J.B., por mucho que investigues a esa mujer, no sacarás nada. ¿Por qué no haces turismo por Nueva York y disfrutas de tus vacaciones?»
+1651C|«A mí ya me conoces bien.»
+16536|«No lo sé.»
+1653D|«J.B., ¿qué le pasa a esa persona?»
+16550|«¡Te he dicho que no lo sé!»
+16560|«No lo sé.»
+16577|«Un director que está de moda.»
+1658A|«La secretaria de Andy Moore.»
+1659B|«Es actriz.»
+165A4|«No lo sé.»
+165AD|«El fundador del imperio Bloom. Murió hace poco, creo. J.B., ¿por qué preguntas por alguien así?»
+165E4|«No lo sé.»
+165EB|«Trabaja en mi misma sección.»
+165FB|«No lo sé.»
+16602|«No te fíes de la policía de esta ciudad. Esto no es un sitio tranquilo como Liberty Town.»
+16637|«No lo sé.»
+16648|«J.B., ¿cómo sabes el nombre de Sleazy?»
+16666|«No lo conozco.»
+16673|«Un crítico teatral famoso.»
+16683|«No lo sé.»
+1668F|«¿La noche del 9? En mi casa. ¿Pasó algo ese día? Ah, es el día en que murió Sarah Shields.»
+166C5|«Ah, ahora me acuerdo. Tenía un artículo a medias y me quedé toda la noche trabajando en la redacción. Sí, eso fue.»
+1670A|«Así que crees que Sarah no se suicidó, sino que alguien la mató.»
+1672E|«¿Cómo voy a saberlo yo?»
+1673B|«O sea, que Sarah vino a esta ciudad a ver a su madre. Pues si buscas a esa madre, quizá averigües algo.»
+16778|«¿Así que esa Sarah tenía un seguro de vida? A lo mejor la mataron por el dinero del seguro.»
+167B2|«Tenga deudas o no, no es asunto tuyo. J.B., no te metas en mi vida. Vuélvete cuanto antes a Liberty Town.»
+167FB|«¿Una herencia? ¿De qué hablas?»
+16808|«No te entiendo...»
+16817|«Nada, me apetecía oír tu voz después de tanto tiempo. Pero no esperaba que te presentaras aquí delante de mí.»
+1685E|«Pues no conozco ese caso.»
+1686E|«¿Qué pasa con eso?»
+1687C|«Sí, escribí un artículo sobre eso. ¿Y qué?»
+168A4|«¿Por qué me preguntas eso a mí?»
+168B8|«J.B., ya basta. Me estás estorbando en el trabajo. Vete.»
+168DB|«Por cierto, J.B., ¿te hiciste policía por aquella chica a la que mataron cuando tenías 20 años?»
+1690F|«No, nada en especial.»
+1691A|«¿Esta es esa Sarah Shields?»
+16928|«¿Qué? ¿Sarah te envió esto? ¿Por qué te mandaría algo así?»
+16956|«¿Qué pasa con esto?»
+16967|«No lo sé.»
+16972|«J.B., ¿dónde has conseguido eso...?»
+16981|«No lo sé.»
+16986|«He dejado de fumar. J.B., fumar tanto te hará daño.»
+169A3|«¿Y qué?»
+169B3|El hombre no parecía de fiar.
+169C9|Christie estaba inquieto.
+169E0|«¿J.B. Harold, policía de Liberty Town? ¿Y qué quiere de mí?»
+16A08|«Usted...»
+16A11|«No tengo nada que decir.»
+16A1C|«¿Qué?»
+16A21|«Qué pesado. Váyase.»
+16A31|«No tengo nada que contarle.»
+16A3E|«Yo soy Richard Christie.»
+16A50|«48 años.»
+16A59|«Este local es mío.»
+16A67|«Grupo A.»
+16A6D|«Me he casado dos veces, pero no tengo suerte con las mujeres. Ahora vivo solo.»
+16A88|«Nunca he salido de Manhattan en todos estos años.»
+16AA5|«Llevo 20 años con joyas y oro. Un negocio basado solo en la confianza.»
+16ACB|«Aún no me creo que Sarah se suicidara. ¿Sabe usted lo que siente un padre que pierde a su hija?»
+16AFB|«La dejé de pequeña, pero Sarah era mi única hija. Era buena y cariñosa.»
+16B2C|«¿¡Que Sarah no me quería!? ¿Quién ha dicho eso? No se crea esas tonterías.»
+16B59|«No conozco a ese hombre.»
+16B66|«Nadie me guarda rencor.»
+16B7F|«Parece que quería mucho a Sarah.»
+16B97|«Lo siento, no me gustan los italianos.»
+16BAB|«¿Conoce a alguien del imperio Bloom?»
+16BBF|«No lo sé.»
+16BC8|«La compañera de piso de Sarah. Una chica antipática; cuando me ve, ni me saluda.»
+16BFA|«¿Quién es ese?»
+16C05|«Un hombre que se ve mucho en el M&M.»
+16C17|«No lo sé.»
+16C24|«Solo la aconsejo sobre cómo llevar la tienda.»
+16C44|«Los ricos son caprichosos.»
+16C53|«No he vuelto a ver a Claudia desde que nos separamos.»
+16C6D|«La portera del edificio de Sarah.»
+16C7D|«Ya lo habrá visto. Dicen que sale con la compañera de piso de Sarah.»
+16CA0|«No lo sé...»
+16CAB|«Con los negros no hablo.»
+16CBE|«Sí, me compró joyas en este local.»
+16CE3|«Esa noche, víspera de la inauguración de la tienda de una amiga, estuve ayudando a decorarla: "Boutique Avenue", en Greenwich Village. La dueña es Selina Brown.»

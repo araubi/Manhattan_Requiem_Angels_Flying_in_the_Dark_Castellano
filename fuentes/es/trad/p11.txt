@@ -1,0 +1,5 @@
+# pantalla de selección del control (RAM 4B4E)
+06A4E|¡¡ ELIGE CONTROL !!
+06A5B|1: Ratón
+06A61|2: Teclado
+06A69|   o joystick

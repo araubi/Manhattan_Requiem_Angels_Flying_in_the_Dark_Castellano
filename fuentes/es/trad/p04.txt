@@ -1,0 +1,240 @@
+134FC|«No conozco a esa mujer.»
+13508|«Ah, el presidente del imperio Bloom. Dicen que murió. Era cliente fijo. Le encantaba cómo tocaba Sarah; desde que ella entró, venía casi cada noche.»
+13557|«No lo sé.»
+1355E|«¡Anda, si conoce al inspector Armstrong! ¿Entonces usted también es policía? ¿Así que es verdad que a Sarah pudieron matarla?»
+135BE|«La madame no está. Ha salido.»
+135D4|«¿La noche del 9? Aquí trabajando, claro.»
+135EF|«Yo qué sé. Las mujeres son caprichosas.»
+1360F|«¿Qué pasa con la madre de Sarah?»
+13626|«A los clientes pesados ni les contestaba.»
+13639|«¿De qué habla?»
+13645|«La madame es muy lista, seguro que gana dinero.»
+1366B|«Ahora que lo dice, el día que murió Sarah había un cliente muy borracho. Me costó lo mío atenderlo. ¿Su nombre? Un tal Andy Moore.»
+136C8|«Encima ese Andy Moore se puso a discutir con la mujer que le acompañaba. Qué apuro. ¿Ella? La actriz Barbara Lane.»
+1371C|«Esta es Sarah. ¿Es amigo suyo?»
+13734|«Vaya, es una tarjeta de aquí. No sabía que tuviéramos esto.»
+1375E|«No lo sé.»
+1376D|«¿Qué es esto?»
+13776|«Es la medicina que tomaba Sarah a veces. ¿Estaría enferma?»
+1379B|«Oiga, eso que lleva es peligroso.»
+137AB|«No lo sé.»
+137BC|Ella miraba a J.B. con extrañeza.
+137D9|«Hola. ¿Quiere saber cosas de Sarah?»
+137F5|«¿Qué desea?»
+13800|«¿De qué se trata?»
+13809|«Usted es el señor Harold. Yo soy Ann Murphy, encantada.»
+13825|«23.»
+1382A|«Trabajo en la sección de caballeros.»
+1383E|«Grupo O.»
+13846|«Mi marido y mi hija, Emily. Es pelirroja y preciosa.»
+13868|«Nací aquí.»
+13872|«Me casé a los 20 y ahora soy muy feliz.»
+1388A|«¿Qué Sarah Shields? Conozco a dos con ese nombre. Las dos amigas mías. Qué casualidad, ¿no? Pero Sarah J. murió.»
+138EA|«No lo sé.»
+138F1|«Es el padre de Sarah J.»
+138FF|«No lo sé.»
+13912|«Una amiga del instituto. Le presenté a Sarah, pero no se llevaban muy bien.»
+1394D|«No lo sé.»
+13969|«Es el nombre de la madre de Sarah J. Sarah me dijo que no llegó a verla.»
+13997|«El novio de Sarah O.»
+139A3|«Franny está loquita por él, pero no he visto hombre más informal. Es un mujeriego.»
+139D9|«Una amiga de Sarah O. Quiere ser actriz.»
+13A02|«¿La noche del 9? En casa.»
+13A13|«No lo sé.»
+13A21|«Tenía una carta de su madre. Pero fue a buscarla y no la encontró.»
+13A50|«No se llevaba bien con Franny. Decía que pensaba irse a vivir sola.»
+13A84|«Mi marido trabaja en una aseguradora y quería clientes, así que le insistí a Sarah para que se hiciera un seguro. Y dijo que el beneficiario le daba igual. Lo normal es poner a los padres.»
+13AF1|«Le conté que tenía una amiga con su mismo nombre, y me dijo: "¿Y si la pongo de beneficiaria?". A Sarah le hizo mucha gracia.»
+13B4A|«Sarah J. y yo éramos amigas de la infancia. Nos encontramos por casualidad en esta sección.»
+13B7A|«Nada en especial.»
+13B87|«Es una foto de Sarah J.»
+13B91|«Es donde trabajaba Sarah J.»
+13B9D|«Sarah J. me la enseñó una vez.»
+13BB0|«¿Quién sabe?»
+13BB5|«No sé nada.»
+13BC1|«No lo sé.»
+13BC9|«Vi a Sarah O. con un hombre alto y mayor que le compraba cosas.»
+13BED|«No lo sé.»
+13BFC|El dueño del local tenía cara de hombre serio.
+13C18|«Bienvenido. ¿Qué desea? ¿Quiere saber de Sarah? Perdone, ¿y usted es...? El señor Harold. ¿Conocía a Sarah?»
+13C64|«Vaya, es usted.»
+13C72|«¿Qué desea?»
+13C7E|«William Shields.»
+13C8A|«53 años.»
+13C92|«Soy el dueño de este local.»
+13C9E|«Grupo B.»
+13CA5|«Mi mujer y yo. Mi hija... murió.»
+13CBB|«De Filadelfia.»
+13CC8|«Trabajé muchos años para el señor Lawrence Bloom, el presidente del imperio Bloom que falleció hace poco. Abrí este local al jubilarme.»
+13D0B|«¿Sarah Shields? Es mi hija, pero ella... se suicidó.»
+13D2A|«Quería ser actriz. Por fin iba a cumplir su sueño de actuar en Broadway, y murió.»
+13D6C|«Este es el guion de la obra; lo último que dejó. Verlo me hace sufrir. Si le sirve de algo, lléveselo.» Y William Shields le dio un libro a J.B.
+13DD7|«No lo sé.»
+13DE9|«Es el nieto del presidente Bloom. El presidente decía que Leonard no valía para los negocios.»
+13E1C|«Es el abogado de los Bloom. Creo que la noche del 9 lo vi al volver a casa. Fue al cerrar, sobre las 12. Y, cosa rara, iba con una mujer.»
+13E88|«No lo sé.»
+13E92|«Es el productor de la obra en la que iba a actuar mi hija.»
+13EB3|«No lo sé.»
+13EB9|«Es actriz. Mi hija iba a actuar con ella en la misma obra.»
+13EDD|«No lo sé.»
+13EE3|«Le debo mucho al presidente. Al jubilarme me regaló este local; nunca lo olvidaré. Sí, vive en el East Side, en la calle 81.»
+13F38|«No lo sé.»
+13F3F|«Después del suicidio de Sarah, vino a preguntar también aquí.»
+13F5D|«Dicen que le va mal con su marido y que ha vuelto a casa.»
+13F7F|«Al señor Dixons lo conozco. Era amigo del presidente Bloom.»
+13FB5|«¿Ha averiguado por qué se suicidó Sarah?»
+13FCE|«¿La noche del 9? Creo que estaba en el local.»
+13FE8|«¡Con la ilusión que le hacía el estreno...! ¿Por qué tuvo que pasar esto? ¿Sabe algo de mi hija? Si sabe algo, dígamelo, por favor.»
+14041|«Su sueño era ser actriz y siempre ensayaba baile con mucho afán. Cuando hizo la audición y le dieron el papel, se puso loca de contenta.»
+14094|«Quiero saber de verdad por qué se suicidó Sarah. Seguro que pasó algo.»
+140D3|«Este local era del presidente Lawrence Bloom, pero me lo cedió como indemnización por mi jubilación. Gracias a eso, me va bien.»
+14119|«No lo sé. Yo no sé nada...»
+14126|«Señor Harold... Lo único que puedo decirle es que la señorita Laurie vivió en Chicago... Nada más.»
+1415E|«Es la obra en la que iba a actuar mi hija.»
+1417C|«Dos o tres días antes de morir, Sarah volvía de clase de baile y se encerraba en su cuarto. Quizá le preocupaba algo.»
+141C0|«Nada más...»
+141CB|«¿Quién? ¿Sarah Shields, dice?»
+141DE|«No lo sé.»
+141E2|«Así que hay alguien con el mismo nombre que mi difunta hija. El segundo nombre de mi hija empezaba por N, de Natalie.»
+14215|«¿Qué pasa con esto?»
+1422A|«No lo sé.»
+14236|«No puedo decirle nada.»
+14245|«Mi hija iba a actuar en esta obra, "Angel".»
+1426B|«No puedo decirle nada.»
+1427A|Era un hombre alto y elegante.
+1428F|Andy Moore miraba a J.B. con aire tranquilo.
+142AA|J.B. notó que se esforzaba por parecer tranquilo.
+142CA|Andy Moore tenía una expresión serena.
+142E0|«¿Qué quiere de mí? ¿Preguntar por Sarah Shields...? Vaya, ¿y qué quiere saber?»
+14306|«¿Usted?»
+1430C|«No tengo nada que decir. Váyase.»
+1431C|«Tengo trabajo, si me disculpa.»
+1432D|«¿Qué pasa?»
+14333|«No tengo nada que decir.»
+14339|«Harold, ya se lo he contado todo.»
+1434D|«Usted sabe que soy Andy Moore. Yo, en cambio, no sé cómo se llama. J.B. Harold, ¿eh? ¿Y qué quiere de mí?»
+14398|«42 años.»
+1439F|«Para entendernos, soy director de escena.»
+143B6|«¿Y para qué quiere saber eso?»
+143C8|«¿Es usted detective? Me divorcié hace 5 años. No tengo hijos.»
+143EC|«De Chicago.»
+143F2|«Digamos que estudié arte dramático en la universidad y después me dediqué a esto.»
+1441B|«¿Sarah Shields? ¿Por qué viene a preguntarme a mí por esa mujer?»
+1443C|«¿Qué está investigando? ¿Quiere saber por qué murió Sarah? Lo siento, no sé nada. Váyase.»
+1447F|«¡Qué pesado! ¡¡Ya le he dicho que no lo sé!!»
+14494|«Vaya, así que es amigo suyo...»
+144A7|«Pues no lo sé.»
+144B3|«La madame del M&M. Una mujer muy astuta.»
+144CE|«El camarero.»
+144D7|«Coincidimos en el M&M. Un niño rico y vago.»
+144F8|«No lo sé.»
+14509|«El hombre que tiene delante.»
+1451B|«Mi secretaria.»
+14526|«La protagonista de mi nueva obra. ¿Qué pasa con ella? ¿No tendrá algún escándalo suyo? Ahora está ensayando en el "Pineapple Dance Studio", aquí cerca.»
+14592|«No lo sé.»
+14598|«Me han dicho que murió hace poco.»
+145AC|«No lo sé.»
+145B5|«Uno de los admiradores de Barbara. Un juerguista.»
+145CF|«Es mi agente. Hemos trabajado juntos varias veces.»
+145F6|«No conozco a ese hombre.»
+14606|«De ese hombre ni he oído el nombre ni lo he visto nunca.»
+14624|«¿Un inspector de la comisaría 6? Lo siento, no he hecho nada para que me persiga la policía.»
+1464D|«Los críticos son como parásitos. Ganan dinero hablando mal de los demás. Dixons no es distinto.»
+14690|«Pues...»
+14699|«Es mi hermana. ¿La ha visto?»
+146B0|«Vaya, ¿jugando a los detectives? ¿La noche del 9? Pues no me acuerdo.»
+146D3|«¡Lo que yo hiciera el día 9 no es asunto suyo!»
+146F1|«¿Cómo voy a saber yo por qué murió una mujer llamada Sarah Shields?»
+1471F|«Mi mujer no entendió que mi vida es el trabajo.»
+1473D|«Eso lo lleva mi agente, Allen Houston. Pregúntele a él.»
+14767|«¡Qué pesado! ¡No tengo nada que decir!»
+1477A|«¿De qué habla?»
+14784|«La protagonista es Barbara Lane.»
+14795|«Eso no tiene nada que ver conmigo.»
+147A3|«Todos queremos olvidar la guerra. No pienso contarle nada de aquello ahora.»
+147D8|«No lo sé. ¿De qué habla?»
+147EB|«Si ya ha terminado, váyase.»
+147FF|«¿Esta es la Sarah Shields de la que habla?»
+14812|«¿Y qué pasa con esto?»
+1481D|«¿Cómo voy a saberlo?»
+1482A|«¿Y qué pasa con esto?»
+14839|«... ¿Dónde ha conseguido eso?»
+1484B|«No lo sé.»
+14852|«¿Y-y qué pasa con eso?»
+14860|«No sé qué es eso.»
+14870|«No fumo Camel.»
+1487B|«¿Qué? ¿La verdadera madre de Sarah es...?»
+1488D|«¿Dónde ha conseguido ese guion? ¿Qué está investigando?»
+148AC|«¿Y qué?»
+148B5|Le brillaba el sudor en la frente.
+148C7|Barbara Lane tenía cara de mujer orgullosa.
+148E0|Al ver a J.B., ella sonrió.
+148FA|«¿Es usted quien quiere hablar conmigo? Las entrevistas, a través de mi oficina. ¿Cómo? ¿Quiere saber de Sarah Shields?»
+1493A|«¿Usted otra vez?»
+14944|«Estoy ocupada. Váyase.»
+14956|«¿Es usted?»
+1495E|«¿Qué?»
+14963|«No tengo nada que decir.»
+1496F|«Ya no tengo nada que contarle. Estoy muy ocupada ensayando.»
+1498F|«Mi nombre ya lo sabe, ¿no?»
+149A2|«26. Y no me quito años.»
+149B2|«Actriz.»
+149B9|«Grupo A.»
+149BF|«Soltera, por supuesto.»
+149CA|«Nací en Tennessee.»
+149D9|«Llevo 5 años en los escenarios de Broadway. Quiero que esta obra sea la más importante de mi carrera.»
+14A10|«Lo siento, no sé nada.»
+14A21|«¿Qué pasa con esa chica?»
+14A33|«... Sí, la conozco. Estaba entre las que se presentaron a la audición de "Angel". ¿Y qué?»
+14A69|«¿Quién?»
+14A77|«Me lo presentó Andy. Andy vivió una temporada en el mismo sitio que él.»
+14AAA|«¿Quién será?»
+14AB3|«No soporto a ese hombre. Un tipo vacío que cree que con dinero se consigue todo.»
+14AEA|«Pues no lo sé.»
+14AFD|«Andy me tiene mucho aprecio.»
+14B15|«Diane está loca por Andy.»
+14B2A|«Yo soy yo.»
+14B36|«No lo sé.»
+14B3D|«La vi una vez en el M&M. Estaba sentada al piano.»
+14B6F|«No lo sé.»
+14B75|«Es un fan mío. Quiere ser músico. Trabaja en "Bleecker Records", en el East Village.»
+14BB3|«El agente de la nueva obra.»
+14BC6|«En este mundillo, si te juntas con un hombre así, estás acabada.»
+14BE5|«No conozco a ningún inspector.»
+14BF3|«Es un crítico duro, pero si él te alaba, este mundo te reconoce.»
+14C27|«¿La noche del 9? Ese día fui a una discoteca. Sí, con Aaron Lambert.»
+14C59|«Sí, estuve bebiendo con Andy en el M&M. No hubo ninguna discusión. Fui a la discoteca con Aaron después.»
+14C98|«¿Cómo quiere que lo sepa yo?»
+14CAD|«Hasta ser una estrella, no pienso en eso.»
+14CCB|«Aquí todo el mundo espera su oportunidad.»
+14CE3|«Andy también escribe guiones. La obra está hecha a mi medida.»
+14D04|«Para el papel principal no hay nadie más que yo.»
+14D1B|«No sé de qué me habla.»
+14D2B|«¿De qué habla?»
+14D3C|«Lo siento, estoy ocupada. Váyase.»
+14D57|«Anda, a esta chica la he visto. Era la pianista del M&M, ¿no? ¿Ella también se llama Sarah Shields? No lo sabía.»
+14D95|«Sí, he estado en el M&M.»
+14DA6|«Eso no tiene que ver conmigo.»
+14DB1|«Anda, es igual que un objeto de atrezo de la nueva obra.»
+14DCC|«No lo sé.»
+14DD4|«Es la tarjeta de la audición de "Angel".»
+14DE9|«No lo sé.»
+14DF0|«Odio ese olor. Es el perfume que usa Diane.»
+14E15|«No es mío.»
+14E23|«Dejé de fumar, es malo para la garganta.»
+14E37|«No lo sé.»
+14E3B|«¿Dónde ha conseguido ese guion...?»
+14E4D|«No lo sé.»
+14E52|El joven miraba a J.B. con una sonrisa boba.
+14E71|«¡Hola! ¿Qué tal? ¿Quiere saber de Sarah Shields? ¿Y usted quién es?»
+14E9A|«¡Guau!»
+14EA2|«¿Es una historia interesante?»
+14EB6|«Aaron Lambert. ¿Y usted quién es? J.B. Harold, ¿eh? Encantado, J.B.»
+14EED|«19.»
+14EF2|«Dependiente en la tienda de discos.»
+14EFF|«AB, creo.»
+14F08|«Mi padre me ha desheredado.»
+14F1B|«De un barrio pijo de Queens, ja, ja, ja.»
+14F35|«Aunque no lo parezca, soy un músico con futuro. ¿Le firmo un autógrafo? Pronto valdrá una fortuna.»
+14F67|«Sí, la conozco. La que le disputaba el papel principal a Barbara.»
+14F86|«Pero como Sarah ha muerto, Barbara ha conservado el papel.»

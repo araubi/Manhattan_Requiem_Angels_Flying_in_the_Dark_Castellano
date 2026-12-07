@@ -1,0 +1,20 @@
+Traduccion y documentacion de "Manhattan Requiem (MSX2) en castellano"
+Copyright (c) 2026 araubi
+
+Se publica bajo la licencia Creative Commons Atribucion-NoComercial-CompartirIgual
+4.0 Internacional (CC BY-NC-SA 4.0).
+
+  https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es
+  Texto legal: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.es
+
+Cubre: README.md, docs/, capturas/, parche/, fuentes/es/trad/ (la traduccion),
+fuentes/es/fuente_es.py (la fuente latina), fuentes/es/presentacion_es.py (los
+rotulos de la presentacion) y fuentes/rom/*.asm y fuentes/rom/comun.inc (las
+rutinas anadidas a la ROM).
+
+No cubre el juego original "J.B. Harold's Case File #2 - Manhattan Requiem:
+Angels Flying in the Dark" ni sus marcas, graficos, textos o codigo, que siguen
+siendo de Riverhill Soft o de sus actuales titulares. Las capturas muestran
+graficos del juego original; se incluyen solo como ilustracion. Las zonas de
+RAM del entorno Disk BASIC que saca fuentes/rom/saca_blobs.py proceden del
+firmware del MSX y tampoco estan cubiertas.

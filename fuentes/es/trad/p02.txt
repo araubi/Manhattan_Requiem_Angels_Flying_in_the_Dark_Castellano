@@ -1,0 +1,230 @@
+0FEB2|«......»
+0FEBA|«Yo lo vi... Por la ventana, vi caer a esa mujer.»
+0FED4|«Esa mujer está muerta...»
+0FEE2|«Suicidarse o que te maten... Muerto estás igual.»
+0FF00|«No lo sé...»
+0FF08|«......»
+0FF10|«... ¿Quién es?»
+0FF1A|«... No lo sé...»
+0FF26|«No lo sé...»
+0FF30|«Ese hombre... no me gusta...»
+0FF45|«Esa mujer, aquella noche... volvió aquí.»
+0FF5E|«Yo no me fío de nadie.»
+0FF6D|«No lo sé...»
+0FF83|«... Los ricos pisotean... a la gente sin pestañear...»
+0FFA6|«......»
+0FFAE|«... A mí los demás... me dan igual.»
+0FFDC|«... Aquella noche estuve en mi cuarto todo el tiempo. Mirando las estrellas hasta medianoche.»
+0FFFF|«Yo no vi nada... y no salí a ninguna parte.»
+1001C|«... Esa mujer saltó... como un ángel, con los brazos abiertos...»
+10041|«Hay gente que está mejor muerta que viva...»
+10060|«Yo no vi nada...»
+10072|«......»
+1007A|«... El dinero ajeno no me importa.»
+10098|«¿Por qué investiga a una muerta? Déjela en paz...»
+100CC|«... Es esa mujer. Esa mujer está muerta...»
+100E1|«No lo sé.»
+100E8|«......»
+10106|Ella llevaba una carta roja escrita en chino.
+10120|La camarera miraba a J.B. con cara de cansancio.
+1013A|«¿Quiere saber cosas de Sarah Shields? ¿Y qué quiere de mí?»
+1015B|«Estoy trabajando. Si me ven charlando, me riñen. Pida algo.» J.B. pidió el plato más barato de la grasienta carta.
+101A4|«Grace Jackson.»
+101B0|«Cumplo 22 el jueves que viene.»
+101C3|«En realidad, soy aspirante a actriz.»
+101D7|«Grupo A.»
+101DD|«Una madre enfermiza y un hermano mayor que es un sinvergüenza.»
+101F7|«Nací en el Bronx.»
+10208|«Mi carrera de actriz la empezaré ahora. Dentro de 10 años pararán autobuses de turistas aquí: "aquí trabajó una gran estrella".»
+1025C|«Sí, la conozco. Pero Sarah ha muerto. Se tiró por la ventana de su piso.»
+1028C|«Sarah se fue sin decirle nada a Eric. Y cuando por fin volvió, se suicidó.»
+102C9|«No lo sé.»
+102DC|«No me suena ese nombre.»
+102E8|«No lo sé.»
+102EF|«No conozco a esa persona.»
+102FF|«¿¡Conoce a Andy Moore!? Muchísima gente quiere salir en sus obras. Sarah, la que murió, también.»
+10341|«Es la secretaria de Andy Moore. En la audición estaba a su lado, mirando mal a las chicas que se presentaban.»
+10388|«No soporto a esa actriz.»
+10399|«No lo sé.»
+103A4|«¿Shields? La que yo conozco es Sarah. Sarah O. Shields.»
+103C4|«Dicen que desde que murió Sarah no va a trabajar y se pasa el día encerrado en su piso.»
+103EE|«Ann es amiga de Sarah. La he visto varias veces. Su marido vende seguros y no para de insistir en que te hagas uno.»
+10444|«¿La noche del 9? Trabajando aquí. Mi turno es de 7 de la tarde a 2 de la madrugada.»
+10470|«Sería por el disgusto de suspender la audición. Sí, se presentó a una audición de Broadway.»
+104AD|«Últimamente Sarah salía con otro hombre que no era Eric. Uno rico y mucho mayor que ella. Por cómo hablaba, lo parecía.»
+104F4|«Sarah decía que esta vez sería la protagonista. Que tenía un enchufe muy bueno. Estaba rarísimamente segura de sí misma.»
+10540|«Es una obra de Andy Moore. Yo también quería salir en ella.»
+10568|«Nada en especial. ¿Va a pedir algo?»
+10581|«¿Quién? No lo sé.»
+1058A|«Vaya, un club de Broadway. Un sitio que no es para mí.»
+105A9|«¿Y qué pasa con esto?»
+105B8|«Esta caja de música ya la he visto. La vendían en una tienda de Greenwich Village.»
+105E2|«No lo sé.»
+105E7|«Es la tarjeta de la audición de "Angel". Me presenté con Sarah. A mí me descartaron por el currículum, pero Sarah llegó hasta el final.»
+10638|«¿Qué es esa medicina?»
+10644|«Oiga, no saque cosas raras en el local.»
+1065B|«No lo sé.»
+10668|«¡Pero si es el guion de "Angel"!»
+1067D|«No lo sé.»
+10682|El hombre, con una gabardina arrugada, bebía licor fuerte en la barra.
+106A9|El inspector Armstrong olía a alcohol.
+106CD|«¿Sarah Shields, dice? ¿Por qué investiga usted a esa chica? ¿La conocía?»
+10702|«Hombre, J.B. Harold, de la policía de Liberty Town.»
+1071D|«¿Me trae alguna historia interesante?»
+10738|«Me llamo Bernard Armstrong. ¿Qué, se toma una copa? El bourbon de aquí no está nada mal.»
+10770|«Hace tiempo que pasé de los 40.»
+1077C|«Inspector de la comisaría 6 de la policía de Nueva York.»
+10790|«Grupo O.»
+10797|«Una mujer gruñona y un perrito que no para de ladrar.»
+107B8|«Nací en Harlem.»
+107C4|«Volví de Vietnam y entré en el cuerpo. Un simple inspector no tiene una carrera brillante.»
+107F8|«Sí, claro que la conozco. ¿De qué Sarah quiere saber usted?»
+1081E|«Así que investiga lo de Sarah J. Shields. Menudo trabajo. ¿De qué la conocía? ¿De un pub de Liberty Town? Ya veo. ¿Era guapa?»
+1086C|«¿Sabe una cosa curiosa? Hace una semana murió otra mujer llamada Sarah Shields. Mírelo en el periódico: Sarah N. Shields. Esto se complica.»
+108D5|«¿Es amigo de ese hombre...? Pues su amigo ha cogido malas costumbres.»
+10906|«Dicen que el negocio no le va nada bien.»
+1091E|«No conozco a ninguna madame de club.»
+10937|«Harold, si quiere saber el pasado de Lauren Bennett, vaya al Banco de Nueva York, en Wall Street, y hable con Linda Wilson.»
+10982|«Pues no sé quién será.»
+10991|«Ah, Banzetti es un tahúr de póquer muy hábil.»
+109AE|«El niñato del imperio Bloom. ¿Lo conoce?»
+109CA|«Ese abogado anda metido en el asunto de la herencia.»
+109E6|«Roy Baker también es habitual de las timbas de póquer.»
+109FC|«Ella no ha hecho nada, creo yo.»
+10A12|«No lo sé.»
+10A1B|«El productor de Broadway. Tiene pinta de andar metido en líos.»
+10A43|«Pues no sé quién es.»
+10A51|«Es actriz. Una mujer guapa.»
+10A61|«Es la amante de Richard Christie.»
+10A75|«Parece que murió dejando un testamento escandaloso.»
+10A92|«¿Quién? ¿La madre de Sarah J. Shields? ¿Qué pasa con ella?»
+10ABD|«Gracias a ella, la bebida siempre me sabe bien.»
+10AD5|«La nieta de Bloom.»
+10AE3|«Ojalá no haga una locura tras la muerte de su novia. Es joven; que se busque otra pronto.»
+10B1B|«Es el padre de Sarah N. ¿Le ha sacado algo?»
+10B37|«El chófer de los Bloom. Parece que conoce bien lo que pasa en esa casa.»
+10B60|«¿Quiere ver a Norman? Es un poco peligroso, pero vaya a Harlem. Si lo encuentra, diga mi nombre. A lo mejor le cuenta algo.»
+10BB6|«¿Le ha contado algo ese tipo?»
+10BC8|«¿Así que la hermana de Andy Moore está de viaje por aquí? ¿La ha visto? ¿Le ha contado algo?»
+10BFC|«Ella le hablará del pasado de Lauren Bennett.»
+10C26|«¿Coartada? Lo siento, pero no tengo nada que ver. Aquella noche estaba de servicio.»
+10C4F|«Es verdad que ese suicidio tiene cosas raras. Usted lo está investigando, ¿no? La verdad es que a mí también me tiene mosqueado.»
+10C93|«El misterio del seguro de vida... Pero si Sarah O. murió sin cobrar ese dinero, se descarta matar por el seguro.»
+10CDC|«Parece que en casa de los Bloom hay un buen lío con la herencia.»
+10CF6|«Harold, la Sarah que conocía es una pobre heroína atrapada en la herencia de Lawrence Bloom.»
+10D28|«La caja de música que tenía Sarah J. la tiene la científica. No se puede sacar.»
+10D4E|«A la policía también le llegan rumores de timbas de póquer. Y usted ya sabe dónde se juega, ¿verdad?»
+10D88|«Parece que ese amigo suyo ha metido mucho dinero ahí.»
+10DAC|«A mí también me mandaron al frente. Los que fuimos a esa guerra tenemos muchas cosas que preferimos olvidar.»
+10DE8|«Se ha metido en un buen lío, amigo.»
+10E04|«La copa entre caso y caso sabe a gloria. ¿Se toma una?»
+10E2A|«Es una foto de Sarah J.»
+10E36|«A ver qué significa esta tarjeta...»
+10E4D|«¿Así que Sarah vio esta carta y vino a ver a su madre?»
+10E6C|«Esta caja de música es igual que la que tenía Sarah J. cuando murió.»
+10E8C|«Lo siento, de música no entiendo nada.»
+10EA0|«¿Y qué pasa con eso?»
+10EAE|«Parece aspirina o algo así.»
+10EBE|«Es una cucharilla para cocaína. Se pone la droga en la parte de plástico y se esnifa. ¿De dónde la ha sacado?»
+10EF7|«¿Y qué pasa con eso?»
+10F07|«No lo sé.»
+10F0E|«Yo no fumo Camel.»
+10F1E|«¿Qué? ¿¡La madre de Sarah J. Shields es Laurie Bloom!? Así que era eso...»
+10F51|«O sea, que hay una mujer capaz de cualquier cosa por hacerse con este guion.»
+10F7B|«Eso es, Harold. Parece que Sarah J. era la heredera de Lawrence Bloom. Su suicidio fue un crimen preparado.»
+10FB0|Ella miraba a J.B. con una dulce sonrisa.
+10FD1|«Bienvenido. Es la primera vez que le veo.»
+10FE2|«Vaya, otra vez por aquí. El inspector Armstrong está dentro.»
+11000|«¿Qué quiere de mí?»
+11011|«Patricia Thompson.»
+1101F|«19.»
+11024|«Trabajo aquí.»
+11030|«Grupo O.»
+11035|«Vivo con mi hermana y su marido.»
+11048|«Nací en Seattle.»
+11053|«Vine a esta ciudad al acabar el instituto.»
+1106B|«Ah, la mujer que investiga el inspector Armstrong.»
+1108F|«No lo sé.»
+1109E|«Es el camarero del M&M, en Broadway. El dueño de aquí también es italiano y se conocen de hace años. Dicen que antes trabajó en un casino.»
+11108|«No le conozco.»
+11116|«No lo sé.»
+11124|«Ah, me suena. Es un productor de Broadway.»
+11145|«No lo sé.»
+1114C|«Es actriz.»
+11154|«No lo sé.»
+11163|«Es cliente habitual. Siempre está bebiendo, pero dicen que ha resuelto casos que se daban por cerrados.»
+111BB|«Trabajaba aquí.»
+111DD|«Que quede entre nosotros: el inspector Armstrong investiga un caso. Puede que tenga que ver con lo suyo.»
+1121A|«¿Usted también es policía?»
+11228|«No le conozco.»
+11234|«¿El M&M? Sí, he oído hablar de él. Un local de Broadway. Dicen que la madame es muy lista.»
+1126D|«¿Qué es eso?»
+1127C|«¿De qué será esta medicina?»
+11287|«Una cucharilla para cocaína. He visto alguna en las tiendas de parafernalia.»
+112A6|«No lo sé.»
+112BA|Era una mujer de aspecto serio.
+112D5|«¿Qué desea de mí?»
+112E7|«¿De qué se trata?»
+112F7|«Soy Linda Wilson.»
+11304|«35 años.»
+1130C|«Soy secretaria del director de la sucursal.»
+1131C|«Grupo B.»
+11324|«Mi marido y dos hijos.»
+11335|«De Chicago.»
+1133C|«Llegué a Manhattan el mes pasado, por el traslado de mi marido.»
+1135D|«¿Sarah Shields? No, no la conozco.»
+1136F|«No la conozco.»
+11375|«No la conozco.»
+1137B|«¿¡Lauren!? Me da asco hasta pronunciar ese nombre. Esa mujer mató a mi hermano, Mark Bennett.»
+113B9|«No conozco a esa persona.»
+113C4|«No le he visto nunca.»
+113D3|«No lo conozco.»
+113FA|«Mi hermano era un compositor con mucho futuro, pero lo mataron hace 23 años.»
+11421|«Sí, entonces mi hermano quería a otra mujer, no a Lauren, su esposa. Por eso estaban muy distanciados. ¿El nombre de esa mujer? No, no lo sé.»
+1147C|«Sí, es el inspector, ¿no? Vino a verme para preguntar por Lauren Bennett y mi hermano.»
+114C8|«El 9 estaba en Chicago. Era el aniversario de la muerte de mi hermano.»
+114E9|«Mi hermano tenía un gran talento como compositor y era una persona maravillosa. Me quería muchísimo.»
+11532|«No, nada.»
+11540|«No conozco a esa persona.»
+11549|«¿Qué? ¿Este local es de Lauren Bennett...?»
+11565|«No lo sé.»
+11571|«No lo sé.»
+11575|«Es una partitura antigua. ¡Ah, seguro que es una pieza de mi hermano! Mire, lleva su firma. ¿Dónde la ha conseguido?»
+115BF|«No lo sé.»
+115CB|«Creo que es la llave de una caja de seguridad de algún banco.»
+115EE|«No lo sé.»
+115F8|El dueño de la galería era un hombre de mirada amable.
+11619|«Bienvenido. ¿Quiere ver a Claudia Shields? ¿Quién es usted?»
+11641|«¿Qué desea?»
+1164D|«¿Sí?»
+1165A|«Soy Roger Gibson. ¿Y usted? J.B. Harold, ¿verdad? Encantado.»
+11688|«48 años.»
+11690|«En esta galería expongo mis obras.»
+116AB|«Grupo O.»
+116B2|«Ahora vivo solo.»
+116BC|«Soy de Boston.»
+116C8|«Soy un artista desconocido.»
+116DA|«¿No será Sarah J. Shields?»
+116F1|«Es la hija de Claudia, que en paz descanse. La pobre se tiró por la ventana y murió, ¿verdad?»
+11723|«Parece que Sarah no era hija de Claudia. Puede que Claudia le escribiera esa carta para contarle algo sobre eso.»
+11777|«No lo sé.»
+1177D|«Fue el primer marido de Claudia. Cuando ella murió le avisé, pero ni siquiera vino al entierro.»
+117BB|«Ese hombre estuvo aquí. Me compró una obra. Me preguntó muchas cosas sobre Claudia.»
+117F9|«No lo sé.»
+11808|«No conozco a esa persona.»
+11827|«Creo que vino a ver a Claudia poco antes de que muriera. Estuvieron hablando mucho rato, pero no sé de qué.»
+11883|«Murió... Estaba borracha y salió a la carretera. La atropelló un coche... Murió en el acto. Hace medio año.»
+118E0|«¿El 9? Estaba en Washington por trabajo.»
+118FE|«Una vez puse un anuncio buscándola en el periódico. Claudia no soportaba la vida tranquila. Se iba sin más y luego volvía.»
+11957|«Sí, con Claudia nunca me casé. Pasamos de todo, pero me alegro de haber vivido con ella. Tenía muy buen corazón.»
+119BA|«Nada más.»
+119C6|«Es esta chica. Sarah, la hija de Claudia.»
+119D9|«No lo sé.»
+119DD|«Es la carta que envió Claudia antes de morir. Sarah vino a verme con ella. Pero, por desgracia, Sarah y Claudia no llegaron a verse.»
+11A39|«Qué caja de música tan entrañable. Es una caja Laurie, ¿no? La fabricaba Bloom Toys.»
+11A67|«No lo sé.»
+11A74|«¿Qué es?»
+11A7D|«¿Qué pasa con esto?»
+11A8F|«Se la di yo a Sarah. Claudia llevaba esta llave cuando tuvo el accidente. No sé de qué es, pero se la di a Sarah como recuerdo de ella.»
+11AE6|«No lo sé.»
+11AEA|«¿La verdadera madre de Sarah se llamaba Laurie?»

@@ -1,0 +1,240 @@
+1A604|«¿Sacrificó a su hija por el negocio...?»
+1A61E|«¿Estará ella en esta ciudad?»
+1A631|«Así que Claudia había muerto...»
+1A643|«¿Qué estará investigando él?»
+1A65B|«Un crítico teatral. Dicen que según su crítica, cualquier obra puede cerrar en una sola noche.»
+1A68A|«Parece que este crítico y Lawrence Bloom eran íntimos amigos.»
+1A69F|«Puede que este hombre lo sepa todo sobre Lawrence Bloom.»
+1A6BB|«La hermana de Leonard Bloom.»
+1A6CA|«¿Le preocupa su hermano?»
+1A6E3|«Este hombre es un camello que se está metiendo en el ambiente de Broadway.»
+1A709|«No entiendo a los jóvenes de hoy. ¿Te parece de fiar?»
+1A728|«El agente de Andy Moore.»
+1A73B|«Parece que conoce a Moore desde hace mucho. Quizá sepa algo.»
+1A761|«¿La hermana de Andy Moore? ¿Te ha contado algo de Moore?»
+1A787|«¿Una mujer que conoce el pasado de Lauren Bennett...?»
+1A79F|«J.B., parece que también hay que investigar el caso de Mark Bennett del que habla ella.»
+1A7CD|«¿Por qué te enviaría Sarah la tarjeta del M&M?»
+1A7EE|«Así que Sarah sabía que Claudia había muerto.»
+1A805|«Vive en un piso de la calle 94 del West Side. He ido varias veces, pero nunca está.»
+1A83B|«¿¡Qué!? ¿¡Que Sarah O. ha muerto!? Esto se complica.»
+1A85E|«¿Quién estará relacionado con Sarah O.?»
+1A874|«¿¡Qué!? ¿¡Otra Sarah Shields!? J.B., parece que también hay que investigar su suicidio.»
+1A8A8|«J.B., ¿investigamos a la gente relacionada con Sarah N. Shields?»
+1A8C4|«¿Se lo has contado a su padre?»
+1A8D8|«Catherine no ha vuelto a llamar desde entonces.»
+1A8EF|«Nadie sabe nada.»
+1A900|«No hay duda. A Sarah la mataron.»
+1A913|«La madre de Sarah: esa es la clave del caso.»
+1A926|«O sea, que Sarah vino a esta ciudad a ver a su madre.»
+1A940|«¿Qué querría contarle Claudia a Sarah?»
+1A95E|«La madre de Sarah es la clave del caso... Por cierto, J.B., con la llave he recogido lo que Sarah guardaba en la caja de seguridad.» Y Jud le dio a J.B. una partitura antigua.
+1A9BD|«Como te decía en la carta, la beneficiaria del seguro de Sarah también era una Sarah Shields. Su nombre completo es Sarah O. Shields.»
+1A9FC|«Fui a la policía de Nueva York a preguntar por la caja de música, pero no me dicen nada.»
+1AA1E|«J.B., parece que la caja de música de Sarah era una caja Laurie que vendía Bloom Toys hace años. Lawrence Bloom, la caja de música y Sarah... Hum...»
+1AA70|«Dicen que la marca reciente del marco de la ventana parece de un golpe con algo metálico.»
+1AAA2|«No había sangre. Pero da la impresión de que Sarah forcejeó con alguien.»
+1AAD3|«Es la nueva obra de Andy Moore. La audición fue a principios de mes. Con ella, Moore aspira al gran premio de teatro de este año.»
+1AB1C|«J.B., detrás de un asesinato siempre hay dinero. ¿Miramos quién de los implicados anda mal de dinero?»
+1AB51|«J.B., tengo la sensación de que detrás de este caso está la herencia de Lawrence Bloom.»
+1AB7E|«Sarah no era hija de Claudia... Quizá haya que investigar el secreto de su nacimiento.»
+1ABB2|«¿Sabría Sarah lo de las timbas de póquer?»
+1AC01|«J.B.... Pete saldrá adelante, ya verás.»
+1AC1A|«Algo no me cuadra, pero ¿así que queda libre de sospecha...?»
+1AC3A|«J.B., ¿por qué habrá desaparecido ella...?»
+1AC57|«Es Sarah en su época de Liberty Town.»
+1AC68|«Que Sarah se parezca a Mary, la esposa de Lawrence... Hum, ¿tú qué opinas, J.B.?»
+1AC94|«¿La tarjeta que te envió Sarah? Ese es el local donde trabajaba Sarah. La dueña es una mujer llamada Lauren Bennett.»
+1ACCB|«¡Ya lo tengo, J.B.! Seguro que esta tarjeta solo se repartía entre los jugadores de las timbas de póquer.»
+1ACFF|«¿Una carta de la madre de Sarah? Pero la tinta del remite está corrida y no se lee. Qué fastidio.»
+1AD34|«¿Qué querría contarle Claudia a Sarah?»
+1AD4B|«¿Esto estaba en el cuarto de Sarah O....? ¿Qué significa?»
+1AD65|«Así que era igual que la caja de música de Sarah J.»
+1AD7E|«J.B., esta es la partitura que había en la caja de seguridad del banco. Es antigua.»
+1ADA4|«¿Será el autor de esta pieza el padre de Sarah?»
+1ADC0|«En esta ciudad hay muchas chicas que sueñan con ser estrellas. ¿Era Sarah O. una de ellas?»
+1ADE4|«Quizá entre los implicados haya más gente relacionada con la audición de la obra de Andy Moore.»
+1AE19|«¿Qué medicina será?»
+1AE24|«Si esta medicina tiene veneno, alguien quería matar a Sarah.»
+1AE51|«J.B., eso es una cucharilla para cocaína.»
+1AE66|«Buen perfume.»
+1AE71|«J.B., mira bien. En la parte de atrás del reloj hay unas iniciales grabadas. ¿No pone P.G.?»
+1AE99|«Pero ¿por qué estaba el reloj de Pete en ese cuarto...?»
+1AEB3|«¿De qué será esta llave?»
+1AEBE|«¡Claro, J.B.! Es la llave de una caja de seguridad de un banco. Bien, averiguaré de qué banco es.» Y Jud se quedó con la llave.
+1AF0C|«Sarah no fumaba. Quizá se lo dejó el culpable.»
+1AF2D|«J.B., ¿has averiguado quién fuma Camel?»
+1AF48|«¡J.B., mira! En el apartado de la madre pone Laurie Bloom. Esto es muy gordo.»
+1AF7F|«J.B., si la verdadera madre de Sarah, Laurie Bloom, es Laurie, la hija de Lawrence Bloom, entonces Sarah era nieta de Lawrence Bloom.»
+1AFD0|«Es el guion de "Angel".»
+1AFE0|«El testamento dice así: "Dejo todos mis bienes a Sarah J. Shields. Si Sarah falleciera, pasarán a quien se reconozca como mi pariente más cercano".»
+1B03E|«Si Sarah ha muerto, ¿para quién será la herencia?»
+1B05E|«Sí, si lo acorralamos, seguro que sale algo. Bien, J.B., ¿vamos a por él?»
+1B08D|«J.B., esta persona está libre de sospecha. Es inútil seguir investigándola.»
+1B0AF|«J.B., no te precipites. Sin reunir más información sobre esta persona, no se puede decir nada.»
+1B0E0|«J.B., ¿está clara la relación de esta persona con Sarah?»
+1B100|«J.B., ¿has preguntado qué hizo esta persona el día 9? No es que crea que se te haya pasado, ¿eh?»
+1B137|«J.B., ¿has preguntado lo suficiente como para saber si esta persona tiene que ver con el caso?»
+1B162|"Muere Lawrence Bloom, presidente del imperio Bloom". El gran magnate de Nueva York falleció el día 1 por la mañana en la Manhattan Clinic de un fallo cardíaco.
+1B1B4|El señor Bloom convirtió Bloom Toys, un pequeño mayorista de juguetes, en una gran compañía. La "caja de música Laurie" y otros productos que hicieron soñar a los niños fueron idea suya.
+1B220|"Se busca". ¿Conoce a Claudia Shields? Buscamos a la mujer de la foto. Estatura media, habla deprisa. 45 años, rubia, ojos azul oscuro.
+1B27E|Si sabe algo, póngase en contacto con: Roger Gibson, Gibson's Gallery, calle Hudson Oeste 10.
+1B2C1|"¿Joven se suicida saltando al vacío?" El día 2X, sobre las 11 de la noche, una dependienta de una boutique que vivía en el West Side murió al tirarse desde su piso.
+1B30B|La fallecida es Sarah O. Shields (23). Según la policía, por los cortes en las muñecas y los objetos hallados, intentó suicidarse con un cuchillo, falló y acabó saltando.
+1B374|"¡Joven se suicida saltando!" El día 2X, a las 12, una joven se quitó la vida. Se llamaba Sarah N. Shields (24). Se tiró desde la azotea de un edificio de Broadway y murió en el acto.
+1B3DF|Su padre, William Shields, dueño de "The Lawrence House" en el East Village, está desolado.
+1B417|«Yo también creo que Sarah J. no se suicidó.»
+1B433|«Si la madre aparece, quizá haya alguna pista.»
+1B452|«Oye, J.B., he mirado periódicos viejos. En los anuncios de hace un año se busca a una tal Claudia Shields. ¿No será la madre de Sarah?»
+1B4A3|«Un seguro de vida y un suicidio misterioso... Esto es un caso.»
+1B4BD|«¿Por qué tendría Sarah una caja de música?»
+1B4D5|«El resultado final de la audición de Sarah O. se dio el día 10. ¿Por qué desapareció Sarah O. antes del resultado?»
+1B51A|«No hay nada nuevo.»
+1B52B|«¿Quién será la verdadera madre de Sarah?»
+1B549|«¿Lo sabría Sarah?»
+1B57F|«J.B., todavía no sé el resultado de la investigación.»
+1B597|«¿Esta es Sarah Shields? Qué guapa. Pero tiene un aire triste.»
+1B5BA|«Una vez fui a ver el M&M. Una madame muy guapa atendía a los clientes. Pero en el local no tenían tarjetas como esta.»
+1B5FE|«J.B., la carta dice: "Querida Sarah: tengo que contarte algo sin falta. Ven a verme, por favor. Te espero".»
+1B656|«Una caja de música de hojalata. Al abrir la tapa suena una melodía.»
+1B67A|«Una partitura antigua. ¿Qué pieza será? Déjame hacer una copia. Se la daré a la encargada de música de la biblioteca.»
+1B6B1|«¡J.B., ya lo sé! Esta partitura es de un compositor llamado Mark Bennett. Se titula "Para el hijo querido que va a nacer". Fue su última obra.»
+1B6FD|«Una tarjeta de audición de Broadway. La expide Big Apple.»
+1B724|«¿Qué medicina será? Ya sé, dame una pastilla. Tengo una amiga farmacéutica. Se la haré analizar.»
+1B755|«J.B., ya sé qué lleva la medicina. Es un analgésico. Pero, ojo, estas pastillas tenían cianuro potásico. Quien las tome, muere.»
+1B7A4|«Teatro, drogas, mujeres... Esa es la clave del caso.»
+1B7BE|«Es un artículo de lujo. No es algo que se compre una chica joven.»
+1B7E1|«J.B., ¿has averiguado quién le regaló este perfume a Sarah O.?»
+1B802|«No sé nada en especial.»
+1B812|«¿De qué será esta llave?»
+1B81F|«Camel.»
+1B828|«Sarah era hija de Laurie Bloom... Oye, J.B., ¿lo sabría Sarah?»
+1B85A|«Un guion de teatro. Mira la página del reparto: el nombre de la protagonista está tachado en negro.»
+1B88A|«Esto... ¿Sarah J. era la heredera de Lawrence Bloom?»
+1B8A4|«J.B., ¿qué tal las pesquisas?»
+1B8BC|«J.B., si puedo ayudarte en algo, dímelo. Haré lo que esté en mi mano.»
+1B8EC|J.B. entró en un bar irlandés de la esquina.
+1B908|Nada más verle, el dueño le sirvió en la barra su bebida favorita sin decir nada.
+1B939|J.B. dejó el vaso sobre la barra.
+1B94E|«J.B., ¿hay algo más que investigar?»
+1B961|«¿Qué dices de repente?»
+1B972|«J.B., no entiendo lo que dices.»
+1B989|«E-eso es...»
+1B992|«No me hagas bromas pesadas. Yo no tengo nada que ver con esa chica, Sarah.»
+1B9B6|«J.B., me estás estorbando. Vete.»
+1B9CB|«Ugh...»
+1B9D4|«Ya basta, J.B.»
+1B9E5|«¿¡Quieres que me enfade!?»
+1B9F3|«E-eso es...»
+1B9FC|«No tengo tiempo para ti.»
+1BA0C|«Nadie me ha pedido nada.»
+1BA1E|«Eso es... Lau...»
+1BA28|«Ya te he contado todo lo que sé.»
+1BA40|«J.B., ¿sospechas de mí?»
+1BA51|«J.B.... eso es...»
+1BA5E|«Sé que buscas al culpable, pero sospechar de mí, que soy tu amigo, es demasiado. Me has decepcionado.»
+1BA92|«Es verdad que conocía a Sarah Shields y que he estado en el M&M. Hice mal en ocultarlo. Pero...»
+1BAD2|«J.B., nunca pensé que llegarías a sospechar de un viejo amigo. Deja esta investigación absurda y vuélvete a Liberty Town.»
+1BB21|«Sí, J.B., es lo que piensas. No quería que tú lo supieras. Un día, hablando con Sarah en el M&M, salió tu nombre. Me quedé de piedra. Sarah te conocía...»
+1BB8D|«Sarah decía: "Si muero, en esta ciudad todos me olvidarán enseguida. Pero aquel policía... quizá él no me olvide nunca".»
+1BBEF|«Sarah...»
+1BBF8|«Sarah me había hablado de ti... Pensé que quizá te había contado algo y te llamé por teléfono. Pero no imaginaba que vendrías aquí.»
+1BC61|«...»
+1BC67|«...»
+1BC6D|«...»
+1BC73|«Quien le comunicó el resultado de la audición fue...»
+1BC8D|«...»
+1BC93|«...»
+1BC99|«...»
+1BC9F|«E-eso... es mío.»
+1BCB0|«...»
+1BCB6|«...»
+1BCBC|«Sarah...»
+1BCC5|«Andy Moore... a Sarah O....»
+1BCDA|«Esa mujer, la herencia...»
+1BCE7|«¿Qué está diciendo?»
+1BCF3|«¿Quién dice que la mató?»
+1BD04|«Y-yo no vi nada.»
+1BD14|«¡No me fastidie! ¿Qué está diciendo?»
+1BD2B|«¿¡Me está llamando criminal!?»
+1BD42|«Ugh...»
+1BD4B|«Es increíble. No hay quien hable con usted.»
+1BD57|«¡Váyase!»
+1BD60|«Ese... le hizo tomar esa medicina a Sarah para... matarla.»
+1BD7F|«¡Y-yo no he hecho nada por encargo de nadie!»
+1BD98|«¡Fuera!»
+1BD9E|«Leonard Bloom...»
+1BDAC|«¡Ya le he dicho que no sé nada!»
+1BDBF|«¿Insinúa que hice algo por dinero?»
+1BDD7|«Sarah estaba mal del corazón. Siempre tomaba medicinas... Y yo se lo conté a ese hombre...»
+1BE08|«Mi hija se suicidó. Se lo ruego, no hable más de eso. Usted entenderá lo que siente un padre que ha perdido a su hija.»
+1BE52|«Es cierto, Sarah no era hija mía. ¿Y qué? Y aunque yo le debiera dinero a Bloom & Co., usted no tiene nada que decir.»
+1BEA9|«Me está estorbando. Váyase.»
+1BEBA|«Aquella noche fui a ver a Sarah. Cuando fue a la cocina, cambié las pastillas del pastillero por las que me dio Leonard Bloom. Ella, sin saber nada, me despidió sonriendo.»
+1BF22|«Al saber que había muerto, me avergoncé de haber obedecido a ese idiota, aunque fuera por dinero. Pero no murió por las pastillas. Se suicidó. No fue culpa mía.»
+1BF8F|«Sarah...»
+1BFAA|«E-eso es...»
+1BFB3|«¿Qué? ¿¡Que esto tenía cianuro potásico!?»
+1BFDC|«Sí, fumo Camel. ¿Y qué?»
+1BFF4|«Ese día, yo... fui al cuarto de Sarah...»
+1C013|«¿A quién han matado? ¿Sarah no se suicidó?»
+1C035|«¿Quién mató a Sarah?»
+1C045|«... E-eso es...»
+1C050|«¿Por qué tenían que matar a Sarah?»
+1C06A|«Yo...»
+1C077|«Sarah...»
+1C080|«... E-eso es...»
+1C08B|«¿Quién ha hecho algo así?»
+1C09E|«Yo...»
+1C0A5|«E-eso es...»
+1C0AE|«Sarah era mi...»
+1C0B9|«Yo...»
+1C0C1|«Señor Harold, ¿qué le pasa? No se altere tanto. ¿Es verdad que a Sarah la mataron?»
+1C0FC|«De verdad que no sé por qué se suicidó Sarah. Pero si alguien la mató... yo también quiero saber quién fue.»
+1C146|«Señor Harold, yo... quería a esa chica como a una hija. ¿Quién fue? Dígamelo, por favor.»
+1C17E|«Por fin... lo ha descubierto... Desde que le conocí presentía que algún día tendríamos esta conversación. Sarah...»
+1C1C3|Lauren Bennett se calló y suspiró hondo. Luego miró fijamente a J.B. y murmuró: «Señor Harold, ¿quiere escuchar mi aburrida confesión?»
+1C225|«... Así que usted cree que a Sarah la mataron.»
+1C245|«Eso es...»
+1C252|«Sarah... la caja de música...»
+1C260|«El padre de Sarah... era Mark...»
+1C290|«Sí, la verdadera madre de Sarah...»
+1C2A8|«Si Sarah moría, la herencia...»
+1C2BA|«No entiendo bien lo que dice.»
+1C2D1|«¡¡Fuera de aquí!!»
+1C2D9|«E-eso es...»
+1C2E2|«¿De qué habla?»
+1C2EC|«¡Fuera!»
+1C2F2|«Sarah... lo sabía.»
+1C300|«¿Eso es todo?»
+1C30C|«...»
+1C310|«La madame no ha hecho nada.»
+1C31E|«¿De qué habla?»
+1C328|«...»
+1C32C|«Y-yo...»
+1C335|«No lo sé.»
+1C33C|«No es asunto suyo.»
+1C34C|«La madame...»
+1C355|«¿Qué quiere saber?»
+1C366|«...»
+1C36C|«Si viene tantas veces, me impide trabajar. Haga el favor de marcharse.»
+1C392|«Por mucho que venga, es lo mismo. Aquí nadie tiene que ver con el suicidio de Sarah.»
+1C3B9|«Haga el favor de marcharse.»
+1C3C8|«Yo hacía trampas en las timbas de póquer. Creo que Sarah le envió la tarjeta del local para avisarle de eso. Ya no quiero seguir engañando a la gente.»
+1C428|«Yo quería que la madame dejara de ganar dinero con timbas amañadas. Pero nunca me escuchó. La madame... es una mujer incapaz de amar.»
+1C47E|«Sarah sabía lo de las timbas de póquer...»
+1C4CB|«¿A quién se supone que he matado?»
+1C4DF|«Qué gracioso. ¿Me está llamando criminal a mí?»
+1C4FA|«¿Quién cree usted que la mató?»
+1C50F|«No lo sé.»
+1C516|«Donde hay un asesinato, hay dinero.»
+1C527|«Lo sabrá quien la mató.»
+1C53B|«Pregúnteselo al culpable.»
+1C54D|«No lo sé.»
+1C554|«¿Usted qué opina?»
+1C563|«No entiendo nada de lo que dice.»
+1C57A|«¿De qué habla?»
+1C582|«Así que fue un asesinato.»
+1C595|«¿De qué habla?»
+1C59E|«¿Tiene algo interesante que contar?»
+1C5AD|«¿Y usted qué sabe?»

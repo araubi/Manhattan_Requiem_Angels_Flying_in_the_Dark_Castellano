@@ -1,0 +1,221 @@
+1C5C0|«¿Qué insinúa? Hablar con usted es perder el tiempo. Sí, le presto dinero a un tal Christie. ¿Y qué?»
+1C600|«Es cierto que mi abuelo dejó la herencia a una mujer llamada Sarah Shields. Pero esa mujer se suicidó. Eso es todo.»
+1C645|«No consiento que piense que yo la maté. En cualquier caso, la herencia de mi abuelo no es asunto suyo.»
+1C690|«Admito que le pedí una tontería a Christie. Creí que sin Sarah la herencia sería, lógicamente, para Nancy y para mí.»
+1C6D2|«Pero resulta que, aunque Sarah muriera, la herencia no sería nuestra... Menos mal que fallé al intentar matarla. Me ahorré un asesinato inútil.»
+1C744|«Eso... fui yo quien a Christie...»
+1C776|«¡Y-yo no he matado a Sarah!»
+1C78B|«¿Qué se supone que sé?»
+1C79A|«Yo no vi nada...»
+1C7A7|«¡No lo sé!»
+1C7AD|«Yo no le guardaba rencor a Sarah...»
+1C7BE|«E-eso es...»
+1C7CA|«¿¡Qué insinúa!?»
+1C7DB|«¡Váyase!»
+1C7E2|«Ni se me había... pasado por la cabeza.»
+1C7F1|«... Nadie me ha pedido nada.»
+1C805|«¿Quién...? Pues...»
+1C812|«Selina... me dijo que si me callaba, me ayudaría con Johnny...»
+1C83B|«¡Y-yo no sé nada! ¡Váyase!»
+1C84F|«Eso es...»
+1C857|«Aquella noche, yo... al padre de Sarah...»
+1C86C|«¿Qué se supone que he hecho?»
+1C87D|«¡Sí! ¡Odiaba a Sarah! Veía que Johnny se iba enamorando de ella. A veces pensaba que, si ella desaparecía, él volvería conmigo.»
+1C8DF|«La verdad es que me alivia que haya muerto. Así puedo volver a mi vida de antes.»
+1C916|«Aquella noche... pensé que Johnny iría a ver a Sarah y volví al piso de madrugada. Entonces... vi al señor Christie salir del edificio con prisas.»
+1C971|«Selina me pidió que me callara, pero cada vez estaba más preocupada. Me alivia habérselo contado. Pero es todo lo que sé.»
+1C9FC|«Yo no vi al culpable...»
+1CA11|«... No lo sé.»
+1CA1B|«Yo... no he matado a nadie.»
+1CA32|«... ¿De qué habla?»
+1CA3F|«... Yo no me fío de nadie. No hago favores a nadie...»
+1CA62|«Yo... no sé nada.»
+1CA74|«... Váyase. No me gusta hablar con la gente...»
+1CA91|«¿Por qué... se esfuerza tanto por los demás? Déjelo estar.»
+1CAC0|«En esta ciudad, vivir así es... la mejor forma de no sufrir.»
+1CAE4|«... Nunca había conocido a nadie como usted. Quizá por eso dejé de creer en la gente...»
+1CB24|«Lo vi... Cuando esa mujer saltó, había alguien en la ventana... A esa mujer la empujaron.»
+1CB93|«¿Qué está diciendo?»
+1CBA3|«¿Quién dice que mató a quién?»
+1CBB5|«¿Usted... lo sabe...?»
+1CBC6|«¿Está usted mal de la cabeza?»
+1CBD7|«¡No sé nada de eso!»
+1CBE4|«... Ugh...»
+1CBF0|«¿Cómo voy a saberlo?»
+1CBFF|«Sí, conocía a Sarah O., pero que muriera no tiene nada que ver conmigo.»
+1CC29|«...»
+1CC2D|«No entiendo nada de lo que dice.»
+1CC43|«Nadie me ha pedido nada.»
+1CC51|«... Eso es...»
+1CC5A|«No sé nada.»
+1CC64|«¿Qué se supone que sabe usted?»
+1CC78|«... A Sarah la mataron...»
+1CC88|«Lo siento, no tengo nada que contarle. Váyase de una vez.»
+1CCA8|«Sí, he conocido a tres mujeres llamadas Sarah Shields. ¿Y qué? Por casualidad, parece que las tres se suicidaron, pero eso no es asunto mío.»
+1CD04|«Ahora estoy muy ocupado con "Angel". No tengo tiempo para jugar a los detectives con un policía de pueblo.»
+1CD3A|«Parece que... ya no puedo seguir ocultándolo... Usted gana. Está bien, se lo contaré todo.»
+1CD6C|«Quiere saber por qué insistía en que no conocía a Sarah, ¿verdad?»
+1CD9B|«A lo mejor a ella también la mataron...»
+1CDB8|«¿Qué? ¿Que aquí está el secreto del nacimiento de Sarah J. Shields...?»
+1CDDB|«La persona a quien Mark dedicó esa pieza...»
+1CDF2|«Y-yo solo animé a Sarah a presentarse a la audición.»
+1CE18|«A Sarah, cocaína...»
+1CE26|«Se lo regalé yo a Sarah.»
+1CE41|«¡Ah, eso...! Así que era eso...»
+1CE5A|«¿Qué? ¿Sarah J. Shields era la heredera de Lawrence Bloom...? Ya veo...»
+1CE7D|«¿De qué habla?»
+1CE88|«En esta oficina no hay nadie metido en crímenes.»
+1CEA4|«¡Andy no ha hecho nada!»
+1CEB6|«No sé de qué me habla.»
+1CEBF|«Los que mueren asesinados también habrán hecho lo suyo.»
+1CED9|«Andy, con Sarah O....»
+1CEEA|«No me haga repetirlo. Váyase.»
+1CF03|«Váyase.»
+1CF09|«¡No lo sé!»
+1CF0F|«Ya basta. Voy a llamar a la policía.»
+1CF23|«¿Qué está tramando?»
+1CF34|«Andy no ha...»
+1CF40|«Aunque supiera algo, no pienso contárselo.»
+1CF5D|«Yo no sé nada.»
+1CF69|«... E-eso es...»
+1CF74|«Lo siento, de verdad que no tengo nada que contarle.»
+1CF94|«Sí, en la audición de "Angel" había una chica llamada Sarah Shields. Y, por casualidad, dos.»
+1CFCD|«Que se suicidaran no es culpa de esta oficina. Si me pregunta por ellas, no sé qué contestarle.»
+1D012|«... Creo que fue el día 9. Una tal Sarah llamó a Andy. Vi a Andy salir a escondidas. Y volvió blanco como el papel...»
+1D076|«Creí que podría confiar en Andy siempre... Pero ahora mi confianza en él se está desmoronando. Quizá sea un asesino...»
+1D0F7|«Andy no consigue dejarlo...»
+1D110|«Andy siempre les regala ese perfume a las mujeres con las que sale.»
+1D144|«Andy...»
+1D151|«¿Qué dice? No me asuste.»
+1D167|«No tengo tiempo para gente como usted.»
+1D180|«...»
+1D184|«No me haga acusaciones raras.»
+1D195|«Yo no he matado a nadie.»
+1D1A9|«¡Ya basta!»
+1D1B9|«... No pregunte tonterías.»
+1D1C9|«Que esa chica se suicidara no es culpa... mía.»
+1D1E4|«¿De qué habla?»
+1D1EC|«Nadie me ha pedido nada.»
+1D1FD|«No quería ceder el papel principal a nadie...»
+1D215|«No entiendo nada de lo que dice.»
+1D22E|«N-no lo sé...»
+1D237|«Yo, a Sarah...»
+1D242|«Estoy ocupada con los ensayos. Váyase.»
+1D25A|«¿Qué quiere que diga? ¿Que el suicidio de Sarah tiene que ver conmigo?»
+1D280|«En cualquier caso, estoy ocupada ensayando. Váyase.»
+1D2A4|«Sarah me daba miedo. Cuando Andy me dijo que quería cambiar de protagonista, me dio tanta rabia que le mentí: le dije que la habían quitado del papel. No pensé que se suicidaría.»
+1D308|«Eso es lo que quería saber, ¿no? Sí, murió por mi culpa. Ya se lo he contado todo... ¿Ya está? El estreno se acerca. Vuelvo al ensayo.»
+1D39A|«E-eso es...»
+1D3A3|«No quería ceder el papel principal...»
+1D3BD|«¿Es cierto el rumor de que a Sarah la mataron?»
+1D3D7|«Señor Harold, ¿quién dice que mató a Sarah?»
+1D3EE|«Richard no ha hecho nada.»
+1D3FF|«¿Por qué me pregunta eso?»
+1D411|«¿A Sarah... la mataron?»
+1D421|«Yo...»
+1D42B|«No lo sé.»
+1D432|«Sarah se suicidó, de verdad.»
+1D447|«No sé de qué me habla.»
+1D457|«Richard, por mí, el dinero...»
+1D46C|«No pienso contárselo.»
+1D47E|«Quien le pidió a Franny que se callara... fui yo.»
+1D493|«¿Qué pasa con el suicidio de Sarah?»
+1D4A9|«Señor Harold, ¿por qué viene a preguntarme a mí?»
+1D4C3|«Sarah se suicidó. Deje ya de investigar.»
+1D4E4|«Es cierto que Richard le pidió dinero a Leonard Bloom. Pero fue por mí. Richard no mató a Sarah.»
+1D52C|«Se lo ruego, no culpe a Richard. Sufre mucho por la muerte de Sarah... Pagaremos la deuda aunque tenga que vender la tienda. Volveremos a empezar.»
+1D5A4|«...»
+1D5C9|«Eso no tiene nada que ver conmigo.»
+1D5DE|«¿Qué está diciendo?»
+1D5F8|«¿Cómo voy a saberlo?»
+1D605|«Nadie me ha pedido nada.»
+1D616|«¿Qué está diciendo?»
+1D622|«No tengo nada que hablar con usted.»
+1D62B|«¿Qué quiere saber?»
+1D63A|«La herencia de los Bloom la gestiono yo bajo mi responsabilidad.»
+1D658|«¿Pero quién se ha creído que es? ¡Yo no tengo nada que ver con crímenes!»
+1D676|«Sí, una mujer llamada Sarah Shields era la heredera de Lawrence Bloom. Pero ¿por qué iban a sospechar de mí, que soy el abogado?»
+1D6AC|«Soy una persona imparcial. Un hombre como usted no está en posición de decirme nada. ¡Váyase!»
+1D6E2|«Muerta Sarah J. Shields, según el testamento la herencia pasa al pariente más cercano. No es Leonard ni Nancy: había otro. El trámite se hará el día 1 del mes que viene.»
+1D751|«El presidente confiaba en mí. Mi deber es hacer la herencia tal como él quería. Es mi trabajo. Sea quien sea el que la reciba...»
+1D7D5|«El presidente tenía una hija de la que se separó de pequeña. El pariente más cercano del testamento es ella. Y por fin la he encontrado.»
+1D830|«J.B., ¿qué quieres decir?»
+1D845|Pete se puso pálido de golpe.
+1D857|«Estoy ocupado. Vete.»
+1D869|Christie se quedó callado.
+1D87C|«Lo siento, no sé nada.»
+1D893|«......»
+1D89C|«No tengo nada que contarle.»
+1D8B0|«......»
+1D8B7|«Yo no sé nada.»
+1D8C4|El hombre no quiso responder.
+1D8D6|«Yo no sé nada.»
+1D8E4|Franny fue a decir algo, pero se calló.
+1D8FF|«... No tengo... nada que responder.»
+1D914|«...»
+1D918|«Váyase. Así no hay quien trabaje.»
+1D930|Moore no respondió.
+1D93E|«No tengo tiempo para usted. Váyase.»
+1D955|Diane no quiso responder.
+1D966|«Es la hora de un ensayo importante. Váyase.»
+1D97E|Barbara se quedó callada.
+1D98A|«Yo no sé nada.»
+1D997|Selina no respondió.
+1D9A4|«Yo no sé nada.»
+1D9B0|El abogado no quiso responder.
+1D9C2|«Sarah O. soñaba con ser actriz de Broadway. La abordé en un bar. Al oír mi nombre, se vino conmigo sin dudarlo.»
+1DA06|«Sarah se aficionó enseguida a la cocaína y hacía todo lo que yo le decía. Para mí era un juego, pero ella creía que saliendo conmigo tendría el papel principal de "Angel".»
+1DA67|«Fue justo el día 9. Era la víspera del resultado, pero no sé quién le dijo que no tenía el papel, y me llamó...»
+1DABE|«Me amenazó: si no iba ya a su piso, llamaría a la revista, lo contaría todo y se mataría. Parecía decirlo en serio. Salí a escondidas, sin avisar a Diane.»
+1DB27|«Al abrir la puerta, Sarah estaba allí con un cuchillo en la mano. Asustado, forcejeé para quitárselo. Y sin querer, se lo clavé.»
+1DB89|«Cayó y no se movió más... Yo estaba en blanco cuando de pronto alguien abrió la puerta y entró. Era ese periodista, Pete Guilford...»
+1DBEE|«Estaba tan alterado que no me extrañó verle. Por miedo al escándalo, le pedí ayuda. Y Guilford dijo: "Yo me encargo de todo. Pero con una condición".»
+1DC55|«La condición era no revelar nunca, pasara lo que pasara, quién era en realidad Lauren Bennett. Yo sabía muchas cosas de su marido, Mark Bennett...»
+1DCBE|«Guilford me amenazó: si hablaba, publicaría lo de Sarah O. y mi adicción. Hice lo que me dijo y llevé a Sarah O. a su coche. Por suerte, nadie nos vio.»
+1DD25|«Pero al leer en el periódico que Sarah O. Shields, que debía de haber muerto ese día, se había suicidado saltando, comprendí que me habían tendido una trampa infantil...»
+1DD76|«Cuando empezó a venir usted, supe que el suicidio de la pianista estaba ligado a la herencia de Lawrence Bloom. Pero yo solo pensaba en el éxito de "Angel".»
+1DDD1|«El cambio de protagonista, el suicidio de Sarah N., lo de Sarah O. y mis drogas... Por miedo al escándalo en "Angel" callé la verdad. Pero usted me ha vencido.»
+1DE2F|«... El padre de Sarah J. Shields era un compositor llamado Mark Bennett. Y Lauren Bennett lo sabía... Seguro que por eso la mataron. No puedo decirle más.»
+1DE93|«Oiga, Harold, ¿sabe por qué empecé con las drogas? En la guerra... en Vietnam vi el infierno... Un terror y una crueldad que superan lo humano.»
+1DEF1|«Soñaba con los aplausos de Broadway y me entregué al teatro. Pero, pasaran los años que pasaran, los recuerdos de Vietnam nunca se borraron. Por las noches me asaltaban las pesadillas.»
+1DF59|«Para huir de esas pesadillas, acabé con las drogas. Qué historia más patética...» Y Andy Moore volvió a su camerino.
+1DFA0|Pete miró fijamente a J.B. y dijo en voz baja:|«J.B., ¿te acuerdas de ella? De Jacqueline, la chica que conocimos de estudiantes...»
+1DFFD|«Entonces... con 20 años, los dos la queríamos de verdad... Pero por una desgracia la alcanzó una bala perdida de un criminal, y perdió su joven vida...»
+1E05E|«Cuando murió ella, inocente, odiamos el crimen con toda el alma. Tú te hiciste policía y yo juré denunciar con mi pluma la realidad que lo crea. Éramos puros.»
+1E0CF|«Pero, J.B., viviendo en esta ciudad, sin darme cuenta... me convertí en esto...» En ese momento, una sirena de policía se detuvo frente al edificio.
+1E12C|«J.B., tú no has cambiado nada. Has buscado la verdad por una pianista de un bar sin nombre... Quizá debí contártelo todo mucho antes.»
+1E18F|«Perdí una y otra vez en las timbas de póquer del M&M y las deudas crecieron hasta no poder más... Por eso no pude negarme a lo que me propuso esa mujer.»
+1E1E6|«Esa mujer, con el abogado Baker, otro jugador de las timbas, planeaba quedarse con la enorme herencia de Lawrence Bloom...»
+1E228|«Si moría Sarah J., la herencia pasaría al pariente más cercano: su hija desaparecida, Laurie. Esa mujer pensaba hacerse pasar por Laurie.»
+1E284|«Pero para eso tenía que callar a Andy Moore, que conocía su pasado. Me obligó a montarle un escándalo a Moore a cambio de mis deudas.»
+1E2E2|«Le di a Sarah O. Shields el resultado de la audición y la empujé a llamar a Moore. El plan era fabricar un escándalo y entrar para chantajearlo. Moore cayó.»
+1E346|«Sarah O. no estaba muerta. La llevé a mi piso y le curé la herida. Le mentí: le dije que con esto le sacaría a Moore un papel, y que debía esconderse.»
+1E3AF|«Sarah O. vivió unas dos semanas en mi piso. No dejé que avisara a nadie. Pero cuando se le pasó el dolor, se empeñó en volver a su casa.»
+1E404|«J.B., al saber que venías a la ciudad, me sentí acorralado. De pronto me entró miedo. Seguro que Sarah se lo contaría a alguien. ¿Qué podía hacer?»
+1E46A|«Llevé a Sarah a su piso y... la... empujé por la ventana... J.B., quien mató a Sarah... a Sarah O. Shields... fui yo...»
+1E4B9|«Pronto llegará ese inspector, Armstrong. Confesaré lo que te he contado. J.B., la casa de Lauren Bennett está en el East Side. Seguro que está allí.»
+1E523|Pete miraba fijamente a J.B. Sus palabras le dejaron a J.B. un sabor amargo...
+1E550|«Hace más de 20 años conocí a un hombre que quería ser compositor: Mark Bennett. Yo tenía 18. Éramos pobres, pero quizá fue la época más feliz de mi vida.»
+1E5BD|«Mark componía cada día al piano. Yo trabajaba día y noche por él... Y por fin reconocieron su talento. Su pieza ganó un concurso.»
+1E627|«Desde entonces, Mark fue un compositor joven reconocido y creó obras maravillosas. Se acabaron las penurias y ya no tuve que trabajar. Pero entonces Mark se alejó de mí.»
+1E691|«Muchas noches no volvía y en casa siempre estaba de mal humor... Enseguida supe que había otra. Y me enteré de que esa mujer esperaba un hijo suyo. Y...»
+1E6FD|«Sí, aquel día, hace 23 años... Mark volvió del trabajo y me dijo: "Separémonos. Así nos hundiremos los dos. Haré las maletas y me iré mañana por la mañana"...»
+1E766|«Solo pude escucharle en silencio... Pasamos la última noche, él en el sofá de abajo y yo en la cama de arriba. Y entonces pasó. Era plena noche.»
+1E7CA|«Me despertaron unos ruidos y la voz de un hombre. Bajé corriendo: todo estaba revuelto y Mark, en el suelo. Vi de espaldas a un ladrón que huía.»
+1E82F|«Al incorporar a Mark, tenía un cuchillo clavado en el pecho. Sin pensar, lo saqué y lo tuve en la mano... Justo entonces llegó la criada, me vio y gritó.»
+1E890|«Me detuvieron por el asesinato de Mark. En el juicio salí absuelta, pero nunca me quité el estigma de haber matado a mi marido. Todos me miraban mal. Huí de la ciudad.»
+1E8F8|«Desde entonces cambié por completo. Dejé de confiar en la gente y de poder amar. Solo el dinero no traiciona. Así, sin darme cuenta, me volví capaz de todo por dinero.»
+1E963|«Cuando conocí a Sarah, su perfil triste se me quedó grabado... Con su infancia desgraciada, me parecía a mí, y la quise. Ella también me lo contaba todo...»
+1E9CE|«Desde que Sarah trabajaba aquí, Lawrence Bloom venía casi cada noche a oírla tocar. Sarah era igual que su difunta esposa Mary de joven...»
+1EA34|«Cuando Roy Baker, de las timbas de póquer, me contó el secreto del secuestro de la hija de Bloom, pensé que la madre que buscaba Sarah podía ser esa Laurie...»
+1EA96|«Un día, Sarah me enseñó una partitura antigua. Dijo que se la dejó su madre. Y era... la pieza que Mark Bennett dedicó hace 23 años al hijo que iba a nacer...»
+1EAFE|«Entonces supe que el padre de Sarah era Mark. Qué ironía. La chica a la que quería era hija de la mujer que arruinó mi vida. Y esa mujer era Laurie Bloom.»
+1EB68|«Cuando Roy Baker me habló del testamento de Lawrence Bloom, nació en mí algo parecido a la venganza: matar a Sarah, hacerme pasar por Laurie y quedarme la herencia...»
+1EBC9|«Hacerme pasar por la mujer que me robó a Mark y quedarme la herencia de su padre... No era solo por dinero. Sarah sabía demasiado de las timbas. Me convenía que desapareciera.»
+1EC30|«Sí, fue la noche del 9. Al cerrar el local, fui a su piso. El día antes le había dicho que tenía que hablar con ella. Al entrar, abrí las cortinas y la ventana.»
+1EC91|«Llamé a Sarah a la ventana y hablamos un rato mirando las luces. Sarah, siempre tan callada, esa noche habló mucho. Y me enseñó una cajita de música en forma de corazón.»
+1ECF3|«Era la caja de música Laurie que le había regalado Lawrence Bloom. Sarah, apoyada en la ventana, escuchaba su triste melodía. Por detrás, le tapé la boca con la cortina...»
+1ED4A|«Se debatió y golpeó la caja de música contra el marco... Yo le empujé la espalda con todas mis fuerzas... Su cuerpo se dobló como si se partiera...»
+1ED9A|«Entre jadeos de dolor, Sarah dijo... sí: "Ma... má, ayúdame..." Y entonces su cuerpo...»
+1EDDC|«... Su cuerpo... se lo tragó la oscuridad de la noche... Al caer, con su vestido blanco... parecía... un ángel...»
+1EE23|«Yo, con estas manos... con estas manos, a Sarah... la empujé por la ventana... Sí, señor Harold... la culpable... soy yo.»
